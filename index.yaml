@@ -5,7 +5,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/AdapterFS
     apiVersion: v2
     appVersion: 0.1.6
-    created: "2026-12-10T16:36:23.651185544Z"
+    created: "2026-12-11T17:30:58.160193886Z"
     description: Expose mounted Kubernetes filesystems through web, WebDAV, SFTP,
       FTP and S3
     digest: 959c14a3ab01f85df985035be2c234ce38c68c0cca39da7375a3f7ac1ad08969
@@ -21,7 +21,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/AdapterFS
     apiVersion: v2
     appVersion: 0.1.5
-    created: "2026-12-10T16:36:23.650758801Z"
+    created: "2026-12-11T17:30:58.159059227Z"
     description: Expose mounted Kubernetes filesystems through web, WebDAV, SFTP,
       FTP and S3
     digest: 42070af41a68ebf603fade516bb302dc7955525f82e45559ebbfcf3799559d55
@@ -37,7 +37,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/AdapterFS
     apiVersion: v2
     appVersion: 0.1.4
-    created: "2026-12-10T16:36:23.65027521Z"
+    created: "2026-12-11T17:30:58.158513303Z"
     description: Expose mounted Kubernetes filesystems through web, WebDAV, SFTP,
       FTP and S3
     digest: a54e87f0c913a373dc18c45660925606c1afb0c8c8f487809271edea8e6bfdb5
@@ -69,7 +69,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.10
-    created: "2026-12-10T16:36:23.652278231Z"
+    created: "2026-12-11T17:30:58.161603499Z"
     description: 'A Kubernetes operator that automatically deletes resources annotated
       with wenisch.tech/ttl when the specified UTC timestamp has passed. '
     digest: 5b0a0aaa96e827325c8e3d28fece6c981e34657b8c9718d1b48cd009a836b1af
@@ -109,7 +109,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.7
-    created: "2026-12-10T16:36:23.654435604Z"
+    created: "2026-12-11T17:30:58.16366138Z"
     description: 'A Kubernetes operator that automatically deletes resources annotated
       with wenisch.tech/ttl when the specified UTC timestamp has passed. '
     digest: 5aadf7a5f5b5201d272be2a4bd628faceaad03d1c0f1e0c337d3fa3da803c80b
@@ -149,7 +149,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.4
-    created: "2026-12-10T16:36:23.653871742Z"
+    created: "2026-12-11T17:30:58.163169828Z"
     description: 'A Kubernetes operator that automatically deletes resources annotated
       with wenisch.tech/ttl when the specified UTC timestamp has passed. '
     digest: 0a7ca6080d8582236ac7cab13d18a2b3b694f0b0fec0e9a701e21ba7aec4d42a
@@ -189,7 +189,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.3
-    created: "2026-12-10T16:36:23.653394483Z"
+    created: "2026-12-11T17:30:58.162612692Z"
     description: 'A Kubernetes operator that automatically deletes resources annotated
       with wenisch.tech/ttl when the specified UTC timestamp has passed. '
     digest: 8a953d58c559b4e05809e47f8e3048c2df5697b04d6c0e50024ac69718701a3b
@@ -229,7 +229,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.2
-    created: "2026-12-10T16:36:23.65287249Z"
+    created: "2026-12-11T17:30:58.16213187Z"
     description: 'A Kubernetes operator that automatically deletes resources annotated
       with wenisch.tech/ttl when the specified UTC timestamp has passed. '
     digest: 6af52490a3d252003854e15243400fdc4d70c95d91e65d93f194ec8c7369985c
@@ -269,7 +269,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-12-10T16:36:23.651741481Z"
+    created: "2026-12-11T17:30:58.16108666Z"
     description: 'A Kubernetes operator that automatically deletes resources annotated
       with wenisch.tech/ttl when the specified UTC timestamp has passed. '
     digest: 905ef5a6e655c45494ad3d328536e9f68428f04bfe5271680d90a088fc44a462
@@ -299,7 +299,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.14.5
-    created: "2026-12-10T16:36:23.674266267Z"
+    created: "2026-12-11T17:30:58.182874181Z"
     description: Self-hosted crawling and indexing platform
     digest: 5ff708710c82860b3fbd41cd3a3b7f3559d714266688fd0d995e99c428f510c5
     home: https://github.com/wenisch-tech/ContextCrate
@@ -326,7 +326,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.14.4
-    created: "2026-12-10T16:36:23.673763481Z"
+    created: "2026-12-11T17:30:58.18231393Z"
     description: Self-hosted crawling and indexing platform
     digest: d6342cc7e6a58e03f63f1db830659030f3fd69aa1f88331298ecb0e6b16f4c62
     home: https://github.com/wenisch-tech/ContextCrate
@@ -353,7 +353,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.14.1
-    created: "2026-12-10T16:36:23.673220358Z"
+    created: "2026-12-11T17:30:58.181830072Z"
     description: Self-hosted crawling and indexing platform
     digest: 181436315d11ba7bd73c3d97d49d27021bf2a302dc2429228ad7b5f97781b910
     home: https://github.com/wenisch-tech/ContextCrate
@@ -380,7 +380,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-10T16:36:23.672741105Z"
+    created: "2026-12-11T17:30:58.181336977Z"
     description: Self-hosted crawling and indexing platform
     digest: 604d36f7504baced88403840fed9d03ec6068e256afa14ffe807c8c3bc803e8e
     home: https://github.com/wenisch-tech/ContextCrate
@@ -407,7 +407,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.13.2
-    created: "2026-12-10T16:36:23.672233249Z"
+    created: "2026-12-11T17:30:58.180834885Z"
     description: Self-hosted crawling and indexing platform
     digest: 3da322e49a623fe965af1e150608778273a6985a13a57f29eb406a7283aa651d
     home: https://github.com/wenisch-tech/ContextCrate
@@ -434,7 +434,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-12-10T16:36:23.671754558Z"
+    created: "2026-12-11T17:30:58.180324147Z"
     description: Self-hosted crawling and indexing platform
     digest: 61578fa73a1bddd887b48d817978808e6650e59e026b06e191d262029779369b
     home: https://github.com/wenisch-tech/ContextCrate
@@ -461,7 +461,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-10T16:36:23.671255438Z"
+    created: "2026-12-11T17:30:58.179827435Z"
     description: Self-hosted crawling and indexing platform
     digest: 06584b254545a6ccf59b79f224a87743dc1e493d98789d1c6d4846b71a9e52a6
     home: https://github.com/wenisch-tech/ContextCrate
@@ -488,7 +488,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.12.0
-    created: "2026-12-10T16:36:23.670731001Z"
+    created: "2026-12-11T17:30:58.179312029Z"
     description: Self-hosted crawling and indexing platform
     digest: 974dd636e86b927465ab01476cae0d6b1ef812562a6640b7a173689c6254eda6
     home: https://github.com/wenisch-tech/ContextCrate
@@ -515,7 +515,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.11.2
-    created: "2026-12-10T16:36:23.670195472Z"
+    created: "2026-12-11T17:30:58.178773178Z"
     description: Self-hosted crawling and indexing platform
     digest: a3cf9fc25ec26efa222fe112fbe179ad3dda28082052dceaa4bc39383a7c8c0d
     home: https://github.com/wenisch-tech/ContextCrate
@@ -542,7 +542,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.11.1
-    created: "2026-12-10T16:36:23.66967934Z"
+    created: "2026-12-11T17:30:58.178233345Z"
     description: Self-hosted crawling and indexing platform
     digest: 8595286c8b7d20c789b44824bc1755e6696631adc10dd51060aab50c1ffa4314
     home: https://github.com/wenisch-tech/ContextCrate
@@ -569,7 +569,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-10T16:36:23.669161105Z"
+    created: "2026-12-11T17:30:58.176989713Z"
     description: Self-hosted crawling and indexing platform
     digest: a299dc7f8f888d8cb0610e50042c79c37b77270e18633b2c41d9f3184000d98a
     home: https://github.com/wenisch-tech/ContextCrate
@@ -596,7 +596,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.10.1
-    created: "2026-12-10T16:36:23.668678396Z"
+    created: "2026-12-11T17:30:58.176296212Z"
     description: Self-hosted crawling and indexing platform
     digest: c112988cc31dad1eb216cc049f3bc6b6821d56a36a18cd5ea491c10af1b6d8a4
     home: https://github.com/wenisch-tech/ContextCrate
@@ -623,7 +623,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-10T16:36:23.668146134Z"
+    created: "2026-12-11T17:30:58.175747262Z"
     description: Self-hosted crawling and indexing platform
     digest: 8f293e5bc65b7d625e80c4b078507bb9a0b04f9a5b4aa2936b79b69bff3b3661
     home: https://github.com/wenisch-tech/ContextCrate
@@ -650,7 +650,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-10T16:36:23.679696204Z"
+    created: "2026-12-11T17:30:58.189043544Z"
     description: Self-hosted crawling and indexing platform
     digest: c6957a07ba6c986e5ffddfaa3b760fab7743807549583bbd4749276ef8e2a474
     home: https://github.com/wenisch-tech/ContextCrate
@@ -677,7 +677,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.8.1
-    created: "2026-12-10T16:36:23.679202595Z"
+    created: "2026-12-11T17:30:58.18838611Z"
     description: Self-hosted crawling and indexing platform
     digest: a7b2aea74cfdadda71bc1c0205b7cd2c0b712d8e64369357679e12e4a59de4d8
     home: https://github.com/wenisch-tech/ContextCrate
@@ -704,7 +704,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-10T16:36:23.678723452Z"
+    created: "2026-12-11T17:30:58.187494708Z"
     description: Self-hosted crawling and indexing platform
     digest: 0871da1981d588a6960d59345b81eb26b5e53c9aded9952104a4a43d7ea2ef09
     home: https://github.com/wenisch-tech/ContextCrate
@@ -731,7 +731,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-10T16:36:23.678193795Z"
+    created: "2026-12-11T17:30:58.186613185Z"
     description: Self-hosted crawling and indexing platform
     digest: 05368c2d036ac1d0fd51fb25de9e65b4109ad20b7512f90240c1b95b2841c2ef
     home: https://github.com/wenisch-tech/ContextCrate
@@ -758,7 +758,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-12-10T16:36:23.677692221Z"
+    created: "2026-12-11T17:30:58.185432851Z"
     description: Self-hosted crawling and indexing platform
     digest: ba7c344eab1eb1f42d6f5aca0bc1629ac93aeeb79e8a57cc23d05a10a678b6b7
     home: https://github.com/wenisch-tech/ContextCrate
@@ -785,7 +785,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-10T16:36:23.6771871Z"
+    created: "2026-12-11T17:30:58.184903037Z"
     description: Self-hosted crawling and indexing platform
     digest: 0fcfecb86eee13ec26e52ab8a76be8691f7d07fd615b080cf5e5ac69014ce537
     home: https://github.com/wenisch-tech/ContextCrate
@@ -812,7 +812,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-10T16:36:23.676703389Z"
+    created: "2026-12-11T17:30:58.184401556Z"
     description: Self-hosted crawling and indexing platform
     digest: ff925318d5ee3f0eed032ad8857b3ed5d29d91fd446d4b2823682bbdad5cf64c
     home: https://github.com/wenisch-tech/ContextCrate
@@ -839,7 +839,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-10T16:36:23.676179623Z"
+    created: "2026-12-11T17:30:58.183910755Z"
     description: Self-hosted crawling and indexing platform
     digest: 76ff5a515681e2756128b8b19c6aadbbb34c42a7a24b3ea8937c95f1c6d5a2e8
     home: https://github.com/wenisch-tech/ContextCrate
@@ -866,7 +866,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-10T16:36:23.675503146Z"
+    created: "2026-12-11T17:30:58.183387073Z"
     description: Self-hosted crawling and indexing platform
     digest: 57a58ba6bd2f434b45a329edf33adb6c34bf34fe7f559d2994d9c23b4c0d4b8a
     home: https://github.com/wenisch-tech/ContextCrate
@@ -893,7 +893,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-10T16:36:23.667627327Z"
+    created: "2026-12-11T17:30:58.175237025Z"
     description: Self-hosted crawling and indexing platform
     digest: 0114eb4b7dcfd79d3b10d8d21de61e0ffaf5381899956a0dd3a4d9ca92104fec
     home: https://github.com/wenisch-tech/ContextCrate
@@ -920,7 +920,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-10T16:36:23.667010054Z"
+    created: "2026-12-11T17:30:58.17471217Z"
     description: Self-hosted crawling and indexing platform
     digest: 479cc7819b18cd17c554523f552cde19b0ba6baebeaa901597bb9c089fd909a6
     home: https://github.com/wenisch-tech/ContextCrate
@@ -947,7 +947,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T16:36:23.665141629Z"
+    created: "2026-12-11T17:30:58.174214216Z"
     description: Self-hosted crawling and indexing platform
     digest: 315677017e60354eb7418848b090c5981554d5db10503e9e7b88fb1d0cb4bb72
     home: https://github.com/wenisch-tech/ContextCrate
@@ -974,7 +974,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-12-10T16:36:23.66144027Z"
+    created: "2026-12-11T17:30:58.170712177Z"
     description: Self-hosted crawling and indexing platform
     digest: 4af3801bb0a851c0f0e3cd07b4e6b6525e1b2f65f990258f94393b50149318c8
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1001,7 +1001,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.14.0
-    created: "2026-12-10T16:36:23.66092521Z"
+    created: "2026-12-11T17:30:58.170160582Z"
     description: Self-hosted crawling and indexing platform
     digest: 9417626f016ecace8d927d48cf497f5a8fed096f7b972648e245216942652bb7
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1028,7 +1028,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.13.2
-    created: "2026-12-10T16:36:23.660384241Z"
+    created: "2026-12-11T17:30:58.16957843Z"
     description: Self-hosted crawling and indexing platform
     digest: ffdaa5a7bb0c5bdc80f136633822a549d03dfd72201d57524a3105874133c5c7
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1055,7 +1055,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.13.1
-    created: "2026-12-10T16:36:23.65988437Z"
+    created: "2026-12-11T17:30:58.167987365Z"
     description: Self-hosted crawling and indexing platform
     digest: 1edb8022676572896573a37dca5e772c76f9fe5d9c253484358e8de9727b3f3e
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1082,7 +1082,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.13.0
-    created: "2026-12-10T16:36:23.659348932Z"
+    created: "2026-12-11T17:30:58.167389172Z"
     description: Self-hosted crawling and indexing platform
     digest: ff1241e663f7d79afee68e9822a2c4eaf8592030f9d7e7bd67112adb391adc60
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1109,7 +1109,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-12-10T16:36:23.658867646Z"
+    created: "2026-12-11T17:30:58.166831456Z"
     description: Self-hosted crawling and indexing platform
     digest: 17eb36b9028c8c9232212ba1982478d71b0f480941e0a4f41c642746f6758911
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1136,7 +1136,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.11.3
-    created: "2026-12-10T16:36:23.658332258Z"
+    created: "2026-12-11T17:30:58.166255305Z"
     description: Self-hosted crawling and indexing platform
     digest: 6fcb8181562a9cbe959638ab44e1d39d7bbbfed1edf1aaf7c63399c22fb8c219
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1163,7 +1163,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.11.2
-    created: "2026-12-10T16:36:23.657768897Z"
+    created: "2026-12-11T17:30:58.165745479Z"
     description: Self-hosted crawling and indexing platform
     digest: 81c985750ef9b08f577fc39a47c15b36f6123be55b8b9a6852c087886279e568
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1190,7 +1190,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.11.1
-    created: "2026-12-10T16:36:23.65619713Z"
+    created: "2026-12-11T17:30:58.165258095Z"
     description: Self-hosted crawling and indexing platform
     digest: 15d4338c9eedfbb0b1cfb50f2414ea7170599a3872c196caa9739659fd550014
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1217,7 +1217,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-12-10T16:36:23.655636124Z"
+    created: "2026-12-11T17:30:58.164714836Z"
     description: Self-hosted crawling and indexing platform
     digest: 923044eeebdb5f90999daa885d7375107cae53786735e6de3628154143a4a252
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1244,7 +1244,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.10.0
-    created: "2026-12-10T16:36:23.655018241Z"
+    created: "2026-12-11T17:30:58.164206582Z"
     description: Self-hosted crawling and indexing platform
     digest: e291b1218e1ecc62e187e46a23c2999ce607d531d60354eed7df7c8b1c292124
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1268,7 +1268,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.9.21
-    created: "2026-12-10T16:36:23.664516713Z"
+    created: "2026-12-11T17:30:58.173707636Z"
     description: Self-hosted crawling and indexing platform
     digest: 2b09efbb45cd6efd8c1358a5047794dfa9f6a5a9e6aa44d76595135410d2b4a1
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1292,7 +1292,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.9.20
-    created: "2026-12-10T16:36:23.664008356Z"
+    created: "2026-12-11T17:30:58.173232625Z"
     description: Self-hosted crawling and indexing platform
     digest: 5ccf79d1070be62f467347ea4292505f8c5bf4285a966aea91153775c13c40d8
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1316,7 +1316,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.9.19
-    created: "2026-12-10T16:36:23.663464902Z"
+    created: "2026-12-11T17:30:58.172725804Z"
     description: Self-hosted crawling and indexing platform
     digest: ac8816590a058f03f9317d58ec0b743d6dcdb4b5374e39568cd9fda5d7f08094
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1340,7 +1340,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.9.18
-    created: "2026-12-10T16:36:23.66293268Z"
+    created: "2026-12-11T17:30:58.172230836Z"
     description: Self-hosted crawling and indexing platform
     digest: 3a53ec55a14485fc18bc4f8e4a49a59ac74e19c70ad4ef1888c158a0d8abefc2
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1364,7 +1364,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.9.17
-    created: "2026-12-10T16:36:23.66244923Z"
+    created: "2026-12-11T17:30:58.171729075Z"
     description: Self-hosted crawling and indexing platform
     digest: 5cdfb5f2c3a84674b8124d9bf0ba42b183fb94d3ff2db183b4e9f6dfdf6189d3
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1388,7 +1388,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/ContextCrate
     apiVersion: v2
     appVersion: 0.9.16
-    created: "2026-12-10T16:36:23.661962153Z"
+    created: "2026-12-11T17:30:58.171248693Z"
     description: Self-hosted crawling and indexing platform
     digest: 04895a0d4bfefc33a6345b9a53b2b682d232e6edb46c687286ce0985055cc565
     home: https://github.com/wenisch-tech/ContextCrate
@@ -1431,7 +1431,7 @@ entries:
           url: https://raw.githubusercontent.com/JFWenisch/ipfix-generator/main/docs/img/preview_jobdetails.jpeg
     apiVersion: v2
     appVersion: 0.6.9
-    created: "2026-12-10T16:36:23.683032486Z"
+    created: "2026-12-11T17:30:58.192433553Z"
     description: A Spring Boot IPFIX traffic generator with a web UI and REST endpoints.
     digest: 06e8bb65ed85a0faa1d0dd415b0ee55d45e2cc01336c2e7a7bc4b0715f4b86a0
     home: https://github.com/JFWenisch/ipfix-generator
@@ -1475,7 +1475,7 @@ entries:
           url: https://raw.githubusercontent.com/JFWenisch/ipfix-generator/main/docs/img/preview_jobdetails.jpeg
     apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-10T16:36:23.682371411Z"
+    created: "2026-12-11T17:30:58.191772443Z"
     description: A Spring Boot IPFIX traffic generator with a web UI and REST endpoints.
     digest: c7c79fcc492bbf01d80a2a0ac51911078a6cb9e58a3c42799a7fd50de2e228b8
     home: https://github.com/JFWenisch/ipfix-generator
@@ -1519,7 +1519,7 @@ entries:
           url: https://raw.githubusercontent.com/JFWenisch/ipfix-generator/main/docs/img/preview_jobdetails.jpeg
     apiVersion: v2
     appVersion: 0.6.4
-    created: "2026-12-10T16:36:23.681667145Z"
+    created: "2026-12-11T17:30:58.191121342Z"
     description: A Spring Boot IPFIX traffic generator with a web UI and REST endpoints.
     digest: 0412a7d41c0cf018365cb8a722f67a4b80c61e325a5d1b6eecdde7810b127100
     home: https://github.com/JFWenisch/ipfix-generator
@@ -1563,7 +1563,7 @@ entries:
           url: https://raw.githubusercontent.com/JFWenisch/ipfix-generator/main/docs/img/preview_jobdetails.jpeg
     apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-10T16:36:23.681010208Z"
+    created: "2026-12-11T17:30:58.190426258Z"
     description: A Spring Boot IPFIX traffic generator with a web UI and REST endpoints.
     digest: 6d2a50aae73917ecf0ead51dbbcf17aadeee72c0f1cce6293bd5b68b8076c201
     home: https://github.com/JFWenisch/ipfix-generator
@@ -1607,7 +1607,7 @@ entries:
           url: https://raw.githubusercontent.com/JFWenisch/ipfix-generator/main/docs/img/preview_jobdetails.jpeg
     apiVersion: v2
     appVersion: 0.6.2
-    created: "2026-12-10T16:36:23.680368139Z"
+    created: "2026-12-11T17:30:58.189706597Z"
     description: A Spring Boot IPFIX traffic generator with a web UI and REST endpoints.
     digest: 05373f4bf3f7eddca600b730e2591fede61e3c32ed5883b655d4af969aa5adb9
     home: https://github.com/JFWenisch/ipfix-generator
@@ -1630,7 +1630,7 @@ entries:
     version: 0.6.2
   - apiVersion: v2
     appVersion: v0.4.2
-    created: "2026-12-10T16:36:23.685726308Z"
+    created: "2026-12-11T17:30:58.194059122Z"
     description: A Helm chart for Kubernetes
     digest: 3fe51f8563bdd4178b9fee7eefb5e57466031c0ea0aae08016e52ac599a68b35
     name: ipfix-generator
@@ -1640,7 +1640,7 @@ entries:
     version: v0.4.2
   - apiVersion: v2
     appVersion: v0.4.1
-    created: "2026-12-10T16:36:23.685253508Z"
+    created: "2026-12-11T17:30:58.193663931Z"
     description: A Helm chart for Kubernetes
     digest: 503c53460ad3686e5d137879c1ca914cb4c30a0a3290b721c71a6bfb3d62b002
     name: ipfix-generator
@@ -1650,7 +1650,7 @@ entries:
     version: v0.4.1
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-10T16:36:23.684631888Z"
+    created: "2026-12-11T17:30:58.193286493Z"
     description: A Helm chart for Kubernetes
     digest: cd6d36a602c3925cb6b22310e2e982beb1e7bc2040890d9dfbf6088b2afa439e
     name: ipfix-generator
@@ -1660,7 +1660,7 @@ entries:
     version: v0.4.0
   - apiVersion: v2
     appVersion: v0.3.16-feature-helm-package.0
-    created: "2026-12-10T16:36:23.683912433Z"
+    created: "2026-12-11T17:30:58.192894598Z"
     description: A Helm chart for Kubernetes
     digest: be02ed7f325e28531884751d9d6d36cbb9ab2e58a68d0d7f11fcf5b837f46bb3
     name: ipfix-generator
@@ -1712,7 +1712,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.27.5
-    created: "2026-12-10T16:36:23.798518094Z"
+    created: "2026-12-11T17:30:58.307948196Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 39e95ffa0ad46ee85cccc178871539a105af8ab1ee0be7c4eabbef6807356112
     home: https://kairos.wenisch.tech
@@ -1778,7 +1778,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.27.3
-    created: "2026-12-10T16:36:23.797588514Z"
+    created: "2026-12-11T17:30:58.307076921Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 257c02417a3b4b1397cc1eb929c116686ba4fff3d6a22b30993af4d5461b65cb
     home: https://kairos.wenisch.tech
@@ -1844,7 +1844,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.27.2
-    created: "2026-12-10T16:36:23.795722863Z"
+    created: "2026-12-11T17:30:58.306203543Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 99332f99754439386b4ba8a62c24b1e3399d1efa8b61d4a54292d14ae52334e4
     home: https://kairos.wenisch.tech
@@ -1910,7 +1910,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.27.1
-    created: "2026-12-10T16:36:23.79454208Z"
+    created: "2026-12-11T17:30:58.305337098Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d658753d72824a7c63886a041dd32f825b4e673e1ad38ee17c7631bfc5996a5b
     home: https://kairos.wenisch.tech
@@ -1976,7 +1976,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.27.0
-    created: "2026-12-10T16:36:23.793668876Z"
+    created: "2026-12-11T17:30:58.304473387Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d2fd1924e97d360548f058b4c2badecacd9db1c1dcf72a05809589df9913bd13
     home: https://kairos.wenisch.tech
@@ -2042,7 +2042,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.26.1
-    created: "2026-12-10T16:36:23.792767529Z"
+    created: "2026-12-11T17:30:58.303565975Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 5d35b9f7453d2958f0e33b9d181fdf3af84169cdbb838d7ba0b52e0ba12fd9e9
     home: https://kairos.wenisch.tech
@@ -2108,7 +2108,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.25.4
-    created: "2026-12-10T16:36:23.791857064Z"
+    created: "2026-12-11T17:30:58.302691785Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 84c5865ae4dea04e040775f005b51c400fd8017ddd9ef42b7a25c8f2a7ec344d
     home: https://kairos.wenisch.tech
@@ -2174,7 +2174,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.25.3
-    created: "2026-12-10T16:36:23.79091473Z"
+    created: "2026-12-11T17:30:58.301803479Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 57eac4e094bb34e9f0c935779a262a1c9e61cf36b656184c01a36b95e93b4d60
     home: https://kairos.wenisch.tech
@@ -2240,7 +2240,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.25.2
-    created: "2026-12-10T16:36:23.790036106Z"
+    created: "2026-12-11T17:30:58.300928658Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 032ac254b840e8f5ad6855713aecb58cad0850a57bb1b40e789cb00c9f0e504a
     home: https://kairos.wenisch.tech
@@ -2306,7 +2306,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.24.7
-    created: "2026-12-10T16:36:23.789159024Z"
+    created: "2026-12-11T17:30:58.300014222Z"
     description: A self-hosted uptime and availability monitoring application
     digest: c7668f57afca34e049e30e902bb020d4aa4daee0626af707a8257aeea464b3f3
     home: https://kairos.wenisch.tech
@@ -2372,7 +2372,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.24.6
-    created: "2026-12-10T16:36:23.788292864Z"
+    created: "2026-12-11T17:30:58.299104346Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 32909d52bc6add82ee305ff4e87af82e62204abf312bdac519b25ce91faf761a
     home: https://kairos.wenisch.tech
@@ -2438,7 +2438,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.24.3
-    created: "2026-12-10T16:36:23.787418597Z"
+    created: "2026-12-11T17:30:58.297504432Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 9f4820e71f349958550c59ea6e34607c725190c110975be677b1b738678025cf
     home: https://kairos.wenisch.tech
@@ -2504,7 +2504,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.24.2
-    created: "2026-12-10T16:36:23.786540484Z"
+    created: "2026-12-11T17:30:58.296067506Z"
     description: A self-hosted uptime and availability monitoring application
     digest: abcf6aa8e2dbdd6ab15c339ebdebf98e38019a6536ce60613f4e1e8a7dd9d3a6
     home: https://kairos.wenisch.tech
@@ -2570,7 +2570,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.24.0
-    created: "2026-12-10T16:36:23.78564097Z"
+    created: "2026-12-11T17:30:58.295201832Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 01aa55058bb479a796c2f63d42e19ff1d6044ae5431733cfcdecd0c20a5d6b1a
     home: https://kairos.wenisch.tech
@@ -2636,7 +2636,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.23.0
-    created: "2026-12-10T16:36:23.783820109Z"
+    created: "2026-12-11T17:30:58.294333072Z"
     description: A self-hosted uptime and availability monitoring application
     digest: f7a47793c7db9c3bd25d5153fa31b274c705dae924c5302dde67db75ad920de7
     home: https://kairos.wenisch.tech
@@ -2702,7 +2702,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Kairos
     apiVersion: v2
     appVersion: 2.22.7
-    created: "2026-12-10T16:36:23.782954679Z"
+    created: "2026-12-11T17:30:58.293444506Z"
     description: A self-hosted uptime and availability monitoring application
     digest: a0d1be711deed0de5acf77be17e3072cca64a182afaf5017460008e1d0539ea9
     home: https://kairos.wenisch.tech
@@ -2767,7 +2767,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.6
-    created: "2026-12-10T16:36:23.782055927Z"
+    created: "2026-12-11T17:30:58.292538907Z"
     description: A self-hosted uptime and availability monitoring application
     digest: fabc8c61edf7da72ebc5e0995e0fc8debe127d34767ad2e64ba71dfddc6f5e00
     home: https://kairos.wenisch.tech
@@ -2832,7 +2832,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.5
-    created: "2026-12-10T16:36:23.781204444Z"
+    created: "2026-12-11T17:30:58.29168199Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 156be198fcaf6c981203f7a43b92a435618bdc50318a6d66a6679c784d950512
     home: https://kairos.wenisch.tech
@@ -2897,7 +2897,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.4
-    created: "2026-12-10T16:36:23.780333564Z"
+    created: "2026-12-11T17:30:58.290833157Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 5384f3a2dfacd8ef8d137e24b7c1e6aee27464795fbb0ba5e158ed70e430da3b
     home: https://kairos.wenisch.tech
@@ -2962,7 +2962,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.3
-    created: "2026-12-10T16:36:23.779493142Z"
+    created: "2026-12-11T17:30:58.289975408Z"
     description: A self-hosted uptime and availability monitoring application
     digest: cb556e7ae829b839e4d3ea23df0d172ebb6141f63ce7f85be0598e71bd80bcbb
     home: https://kairos.wenisch.tech
@@ -3027,7 +3027,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.2
-    created: "2026-12-10T16:36:23.778611261Z"
+    created: "2026-12-11T17:30:58.289110646Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 7bb6fd8e25f8e0911f0acc3310c5b71027b3540378462f27cc53692825b56ff2
     home: https://kairos.wenisch.tech
@@ -3092,7 +3092,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.1
-    created: "2026-12-10T16:36:23.777695497Z"
+    created: "2026-12-11T17:30:58.288220476Z"
     description: A self-hosted uptime and availability monitoring application
     digest: c8905d466360bcbf0227eeea36bf0ccaccf2bed3b822486c215577090e6622f3
     home: https://kairos.wenisch.tech
@@ -3157,7 +3157,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.22.0
-    created: "2026-12-10T16:36:23.776828043Z"
+    created: "2026-12-11T17:30:58.287218306Z"
     description: A self-hosted uptime and availability monitoring application
     digest: b81b3e27366b651f624cc15a7b1f339bcebc43c796e6eb461b6f499dff4dbc2e
     home: https://kairos.wenisch.tech
@@ -3222,7 +3222,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.21.2
-    created: "2026-12-10T16:36:23.77595508Z"
+    created: "2026-12-11T17:30:58.28508124Z"
     description: A self-hosted uptime and availability monitoring application
     digest: c99fafde4f01f70da3888fdfe715ede6c08d944b3933d1a5ad3ced9aebe81bcd
     home: https://kairos.wenisch.tech
@@ -3287,7 +3287,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.21.1
-    created: "2026-12-10T16:36:23.775064964Z"
+    created: "2026-12-11T17:30:58.284229402Z"
     description: A self-hosted uptime and availability monitoring application
     digest: c838b0c4520bde82e310a7ebb1b6b4112baff3c73d35b5aa47e7efd0c3da0d59
     home: https://kairos.wenisch.tech
@@ -3352,7 +3352,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.21.0
-    created: "2026-12-10T16:36:23.774042699Z"
+    created: "2026-12-11T17:30:58.283375991Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2c9bb5b5ff5d869323e70f0d8f53677097d69ac39c69e2798f76b67dfae50401
     home: https://kairos.wenisch.tech
@@ -3417,7 +3417,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.10
-    created: "2026-12-10T16:36:23.765700081Z"
+    created: "2026-12-11T17:30:58.275181777Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8a0fbd3da8006e6e3a82b2c75d77e8756b872e52aebe0e3039d3c076d67e837f
     home: https://kairos.wenisch.tech
@@ -3482,7 +3482,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.9
-    created: "2026-12-10T16:36:23.772389456Z"
+    created: "2026-12-11T17:30:58.282509175Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 349618f0e8dffc10ac67ecdd079c917555cc4de9ea74da5dcef5e31ae7684b8b
     home: https://kairos.wenisch.tech
@@ -3547,7 +3547,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.8
-    created: "2026-12-10T16:36:23.771548874Z"
+    created: "2026-12-11T17:30:58.281623824Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2d9456c4def40fe663133b691f674a96e778eeace772c4d8a83e9595fbfe24a3
     home: https://kairos.wenisch.tech
@@ -3612,7 +3612,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.7
-    created: "2026-12-10T16:36:23.770701238Z"
+    created: "2026-12-11T17:30:58.280759272Z"
     description: A self-hosted uptime and availability monitoring application
     digest: afec41be0806c747c2037e72074799db169c37fb69f627cf16a92fdfce06a289
     home: https://kairos.wenisch.tech
@@ -3677,7 +3677,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.6
-    created: "2026-12-10T16:36:23.76985253Z"
+    created: "2026-12-11T17:30:58.279918635Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2c4c48b72b860794b9b70c60a7da6bb60fd91293e015fdea8e0eb09566015ff5
     home: https://kairos.wenisch.tech
@@ -3742,7 +3742,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.5
-    created: "2026-12-10T16:36:23.768977662Z"
+    created: "2026-12-11T17:30:58.279060646Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8ce0d5bfb30b88b8efd4116995f7fe05534ae9cc4015a79f36ad04524214267d
     home: https://kairos.wenisch.tech
@@ -3807,7 +3807,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.4
-    created: "2026-12-10T16:36:23.768143722Z"
+    created: "2026-12-11T17:30:58.278185955Z"
     description: A self-hosted uptime and availability monitoring application
     digest: c5ecad7a2a5b52a448f31eec6962e5af32e5a1f4cde4f4b7d94cd9bd7a241732
     home: https://kairos.wenisch.tech
@@ -3872,7 +3872,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.3
-    created: "2026-12-10T16:36:23.767319931Z"
+    created: "2026-12-11T17:30:58.277302858Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 0b9d9061d14656b33b18f4fd3d795a6169fd042729c54c1922abcacf394b575f
     home: https://kairos.wenisch.tech
@@ -3937,7 +3937,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.2
-    created: "2026-12-10T16:36:23.766522109Z"
+    created: "2026-12-11T17:30:58.276446512Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8864220bb63dade5153b264cb0a82703007f355f086c738753fc9441eb1faab3
     home: https://kairos.wenisch.tech
@@ -4002,7 +4002,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.1
-    created: "2026-12-10T16:36:23.764831105Z"
+    created: "2026-12-11T17:30:58.273822026Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 9d07add9741f205d68dd06e1b3f458728256477b70d927fc9204793aa7a6f3a9
     home: https://kairos.wenisch.tech
@@ -4067,7 +4067,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.20.0
-    created: "2026-12-10T16:36:23.763955556Z"
+    created: "2026-12-11T17:30:58.273006396Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 58ed2126ed6d693802974df1bc682d3f85e7d32f2e576d19b87ca6c52bceec8e
     home: https://kairos.wenisch.tech
@@ -4132,7 +4132,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.12
-    created: "2026-12-10T16:36:23.754966298Z"
+    created: "2026-12-11T17:30:58.264160342Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 221227f3f979eabdb32b9ad4326e63000e889ead17f9b7774a7b25315952a0d6
     home: https://kairos.wenisch.tech
@@ -4197,7 +4197,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.11
-    created: "2026-12-10T16:36:23.754113742Z"
+    created: "2026-12-11T17:30:58.262983464Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 37b4ae6efbf91a953fe5bdc17da2d6c1e1ee5fe8f6b4421b9643fd3a878ccab8
     home: https://kairos.wenisch.tech
@@ -4262,7 +4262,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.9
-    created: "2026-12-10T16:36:23.761475955Z"
+    created: "2026-12-11T17:30:58.271451169Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 667107cb8749f0043f5ec43371220d1fd3f89aeaade98f9529b28f8ef898af4d
     home: https://kairos.wenisch.tech
@@ -4327,7 +4327,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.8
-    created: "2026-12-10T16:36:23.760647976Z"
+    created: "2026-12-11T17:30:58.270503681Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2e43726207d6169d453de6fc36af745522047a3d24fc72c2b245e19b4cc244e7
     home: https://kairos.wenisch.tech
@@ -4392,7 +4392,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.7
-    created: "2026-12-10T16:36:23.759836117Z"
+    created: "2026-12-11T17:30:58.269701306Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2aa3d5430b133252f3d0f9ebc8cf001eafe6c39527281326fe8809a98541bc88
     home: https://kairos.wenisch.tech
@@ -4457,7 +4457,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.6
-    created: "2026-12-10T16:36:23.759010412Z"
+    created: "2026-12-11T17:30:58.268908879Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 9613d127742cf53318fa7bd916834b8bb787a27133710f48991d909bb15a02c2
     home: https://kairos.wenisch.tech
@@ -4522,7 +4522,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.5
-    created: "2026-12-10T16:36:23.758211017Z"
+    created: "2026-12-11T17:30:58.26805103Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 6b0775bcbc388c132898e5963e1924160d84f00e2331cc8f1b07a7297f0dd241
     home: https://kairos.wenisch.tech
@@ -4587,7 +4587,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.4
-    created: "2026-12-10T16:36:23.75743203Z"
+    created: "2026-12-11T17:30:58.26724613Z"
     description: A self-hosted uptime and availability monitoring application
     digest: e77093de6aca212b72de5f53765a5568f8df6425dafb3880fe471748a59f2467
     home: https://kairos.wenisch.tech
@@ -4652,7 +4652,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.3
-    created: "2026-12-10T16:36:23.756626934Z"
+    created: "2026-12-11T17:30:58.26639839Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 46ca5fa4a442eb9779a2fc455010be9cc156f3394ac185d43ad3fd6e53635309
     home: https://kairos.wenisch.tech
@@ -4717,7 +4717,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.2
-    created: "2026-12-10T16:36:23.755797883Z"
+    created: "2026-12-11T17:30:58.265521916Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 6af3f47795a2deae17314b02f6bf6d98fcce0aab950a16cb5e786fdae503d435
     home: https://kairos.wenisch.tech
@@ -4782,7 +4782,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.1
-    created: "2026-12-10T16:36:23.753277818Z"
+    created: "2026-12-11T17:30:58.262178905Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 915be77b178e849479ac45d708c862359319c47d7d180eb6318f81d7c22225b4
     home: https://kairos.wenisch.tech
@@ -4847,7 +4847,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.19.0
-    created: "2026-12-10T16:36:23.752064303Z"
+    created: "2026-12-11T17:30:58.261356192Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 337b1c414a192e3bf63321991b179d8015bb3fd2b6f017f474358514b6e2ba44
     home: https://kairos.wenisch.tech
@@ -4912,7 +4912,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.18.0
-    created: "2026-12-10T16:36:23.750558739Z"
+    created: "2026-12-11T17:30:58.260548015Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 5753d4e2f36909f97c234a9a91cbde2a1a6de070048d430581593c1918522196
     home: https://kairos.wenisch.tech
@@ -4977,7 +4977,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.17.0
-    created: "2026-12-10T16:36:23.749718586Z"
+    created: "2026-12-11T17:30:58.259750329Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 3963ce57a392040594a0a5d950738f3ca05f2ebc8838d8baa47b171c715fc422
     home: https://kairos.wenisch.tech
@@ -5042,7 +5042,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.16.6
-    created: "2026-12-10T16:36:23.748917438Z"
+    created: "2026-12-11T17:30:58.258962221Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 9b52fe3f7b36b317472c2c5666dd36c02c59b91a160b074c7689f3712e0c74c6
     home: https://kairos.wenisch.tech
@@ -5107,7 +5107,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.16.3
-    created: "2026-12-10T16:36:23.748113404Z"
+    created: "2026-12-11T17:30:58.258163683Z"
     description: A self-hosted uptime and availability monitoring application
     digest: b954456189fb25453d724f0e0bb8951c0eadc36d886070da3a4e525d2c7299f6
     home: https://kairos.wenisch.tech
@@ -5172,7 +5172,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.16.0
-    created: "2026-12-10T16:36:23.747315081Z"
+    created: "2026-12-11T17:30:58.257355036Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 72112f0d68c50849981d0dea0b82e6b87c7e9055551a1d550ac219e3cc32e2e0
     home: https://kairos.wenisch.tech
@@ -5237,7 +5237,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.15.0
-    created: "2026-12-10T16:36:23.746537637Z"
+    created: "2026-12-11T17:30:58.256545557Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 1a9796359dc0f9e996de2d2daf4ffc1785603efc1583b7dda569910cb3d9de73
     home: https://kairos.wenisch.tech
@@ -5302,7 +5302,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.14.0
-    created: "2026-12-10T16:36:23.745736178Z"
+    created: "2026-12-11T17:30:58.255686556Z"
     description: A self-hosted uptime and availability monitoring application
     digest: fd78de8ad7b3100c76b84f5762e1bdf8f1915e23a3475196147606c532da10b8
     home: https://kairos.wenisch.tech
@@ -5367,7 +5367,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.13.3
-    created: "2026-12-10T16:36:23.744896226Z"
+    created: "2026-12-11T17:30:58.254747935Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 31f83d2ccb5c2813c1668ef488a097f249fb82380cddf6714d341a09b17ee312
     home: https://kairos.wenisch.tech
@@ -5432,7 +5432,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.13.2
-    created: "2026-12-10T16:36:23.744055604Z"
+    created: "2026-12-11T17:30:58.252995221Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2aafbdf82103ded62e67eb7606a0251a77acad9b980ad6e2071ae4778f3bb940
     home: https://kairos.wenisch.tech
@@ -5497,7 +5497,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.13.1
-    created: "2026-12-10T16:36:23.743220802Z"
+    created: "2026-12-11T17:30:58.252202323Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 4f92decb504cf5de0466fc8092841388690b59fd81fa69d48a264656f1ca2137
     home: https://kairos.wenisch.tech
@@ -5562,7 +5562,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.13.0
-    created: "2026-12-10T16:36:23.742392412Z"
+    created: "2026-12-11T17:30:58.251389268Z"
     description: A self-hosted uptime and availability monitoring application
     digest: b91b391d929093d2f05900e2ad5c057577178ca8ad68bfd1bbb8820692311340
     home: https://kairos.wenisch.tech
@@ -5627,7 +5627,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.8
-    created: "2026-12-10T16:36:23.740609074Z"
+    created: "2026-12-11T17:30:58.250594587Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8d787138480cc97e67d667e52beda2028d7d9ae0c51e62b8501d3f317ce0a221
     home: https://kairos.wenisch.tech
@@ -5692,7 +5692,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.7
-    created: "2026-12-10T16:36:23.739830749Z"
+    created: "2026-12-11T17:30:58.249818471Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d43601aff636ead59cd99b4c3d81e0598027d874b77a3b95b96f8bf97d907bcf
     home: https://kairos.wenisch.tech
@@ -5757,7 +5757,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.6
-    created: "2026-12-10T16:36:23.739060558Z"
+    created: "2026-12-11T17:30:58.249041934Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 37a6df16e3d7224d829c341fb7591e8a0d0aaeb870bf0fc8528cd8bc33a8fd1e
     home: https://kairos.wenisch.tech
@@ -5822,7 +5822,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.5
-    created: "2026-12-10T16:36:23.73829121Z"
+    created: "2026-12-11T17:30:58.248267021Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d883b9f81966b36433b1d1245f39a6d011f2027d1ec401f34e24931b074c5589
     home: https://kairos.wenisch.tech
@@ -5887,7 +5887,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.4
-    created: "2026-12-10T16:36:23.73753729Z"
+    created: "2026-12-11T17:30:58.247489663Z"
     description: A self-hosted uptime and availability monitoring application
     digest: b9e197ad7285d96b6da0b2d1174589ae72d078fd08e10afd12a493f0a46a7d6f
     home: https://kairos.wenisch.tech
@@ -5952,7 +5952,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.3
-    created: "2026-12-10T16:36:23.736771428Z"
+    created: "2026-12-11T17:30:58.246696655Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 49f42d203411da93e9c61837f6beb7bf698c608129b49d7fba0708d8e8d588ff
     home: https://kairos.wenisch.tech
@@ -6017,7 +6017,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.2
-    created: "2026-12-10T16:36:23.735998914Z"
+    created: "2026-12-11T17:30:58.245866708Z"
     description: A self-hosted uptime and availability monitoring application
     digest: a3ff2ae7dd9d25a2098929ddcf5e747fb26141e40e92b1bf4ea12e70f4f0278f
     home: https://kairos.wenisch.tech
@@ -6082,7 +6082,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.1
-    created: "2026-12-10T16:36:23.735166727Z"
+    created: "2026-12-11T17:30:58.244924431Z"
     description: A self-hosted uptime and availability monitoring application
     digest: cc0861d7385aab01590d53663a7da91072ca078f279886345e504dbbb7975276
     home: https://kairos.wenisch.tech
@@ -6147,7 +6147,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.12.0
-    created: "2026-12-10T16:36:23.73437164Z"
+    created: "2026-12-11T17:30:58.243066803Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 0a6023ceed64c7a112a3b5c3bbf07922ecc488f0560f94b47c6f33c2f73fcc40
     home: https://kairos.wenisch.tech
@@ -6212,7 +6212,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.11.0
-    created: "2026-12-10T16:36:23.733592433Z"
+    created: "2026-12-11T17:30:58.242260911Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 17b3c52507d127519eb4c3b6795e4f48619a61c42d4e4ed757d304536c8efa60
     home: https://kairos.wenisch.tech
@@ -6277,7 +6277,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.10.0
-    created: "2026-12-10T16:36:23.732751209Z"
+    created: "2026-12-11T17:30:58.241456552Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 288cdf23f3a217725a8950eba6210afbd57f234f09153e26cf9328c6eb46e828
     home: https://kairos.wenisch.tech
@@ -6342,7 +6342,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.9.6
-    created: "2026-12-10T16:36:23.815877079Z"
+    created: "2026-12-11T17:30:58.324622432Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 49de875c3837a2ac3b20a571b070cfabcf64e0fe30dd04ee8160f88044da51e9
     home: https://kairos.wenisch.tech
@@ -6407,7 +6407,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.9.5
-    created: "2026-12-10T16:36:23.815142687Z"
+    created: "2026-12-11T17:30:58.323912541Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 6a3ecabaa7c9f90fb50f47eb63801c69ac78ca9052898cd58455b8ef193cb2b2
     home: https://kairos.wenisch.tech
@@ -6472,7 +6472,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.9.4
-    created: "2026-12-10T16:36:23.814450713Z"
+    created: "2026-12-11T17:30:58.323195936Z"
     description: A self-hosted uptime and availability monitoring application
     digest: ec810846954649eebea788af4f683bc2edd4f627f4d8c03b882cdfc648a4daf4
     home: https://kairos.wenisch.tech
@@ -6537,7 +6537,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.9.1
-    created: "2026-12-10T16:36:23.813743642Z"
+    created: "2026-12-11T17:30:58.322461649Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 709c04a41b39d13bdf0fcd724102140f8a2ddf331d83a4f8eff989b7f02d81f9
     home: https://kairos.wenisch.tech
@@ -6602,7 +6602,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.9.0
-    created: "2026-12-10T16:36:23.813028716Z"
+    created: "2026-12-11T17:30:58.321733934Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 22432dd6c1a2d308bfe9a624a2047b3c66792cc5c6dbe834a9582bf8c6b3aace
     home: https://kairos.wenisch.tech
@@ -6667,7 +6667,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.8.2
-    created: "2026-12-10T16:36:23.812303591Z"
+    created: "2026-12-11T17:30:58.320966434Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 915100875854844232f78c39c048ef1f475ce7e0bfced62eab0a91e9324f6aa3
     home: https://kairos.wenisch.tech
@@ -6732,7 +6732,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.8.1
-    created: "2026-12-10T16:36:23.811593173Z"
+    created: "2026-12-11T17:30:58.319233984Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8c7ac427698a9fb1df992420e78a5ee7622e230e32159c556436221cf4cdd219
     home: https://kairos.wenisch.tech
@@ -6797,7 +6797,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.8.0
-    created: "2026-12-10T16:36:23.810827131Z"
+    created: "2026-12-11T17:30:58.318508733Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 29e2fce3ebfac4a1b52a798d6123dddfa5bde988b5a9d607eb002b6e9e519351
     home: https://kairos.wenisch.tech
@@ -6862,7 +6862,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.6
-    created: "2026-12-10T16:36:23.808637858Z"
+    created: "2026-12-11T17:30:58.31781384Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 681cbca275a83f63f271a6257f357a18170ce1b55f3c685a3b2c1cf3d6ac669a
     home: https://kairos.wenisch.tech
@@ -6927,7 +6927,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.5
-    created: "2026-12-10T16:36:23.806553243Z"
+    created: "2026-12-11T17:30:58.317086986Z"
     description: A self-hosted uptime and availability monitoring application
     digest: ed44911f00344846a6413cf7c960a72bc5632998942a3340b99eaa2b58c35a74
     home: https://kairos.wenisch.tech
@@ -6992,7 +6992,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.4
-    created: "2026-12-10T16:36:23.805824411Z"
+    created: "2026-12-11T17:30:58.316380531Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 70bcd7155e95919be5aeea77f6a11f4c0ba8e1a6923c35fc45d632623eb29a09
     home: https://kairos.wenisch.tech
@@ -7057,7 +7057,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.3
-    created: "2026-12-10T16:36:23.80510659Z"
+    created: "2026-12-11T17:30:58.315673345Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 99cfdc75169f91e0e4319ebf700c78b4ed566209d50c7ea46586dd436148dd27
     home: https://kairos.wenisch.tech
@@ -7122,7 +7122,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.2
-    created: "2026-12-10T16:36:23.804421399Z"
+    created: "2026-12-11T17:30:58.314989131Z"
     description: A self-hosted uptime and availability monitoring application
     digest: f8dbaf38586a1e4da03bf3965d77ccd43e46f3ce8cb56a2a7ae86bd402ad60bf
     home: https://kairos.wenisch.tech
@@ -7187,7 +7187,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.1
-    created: "2026-12-10T16:36:23.803696635Z"
+    created: "2026-12-11T17:30:58.314285301Z"
     description: A self-hosted uptime and availability monitoring application
     digest: a7615fca985ca3d3b6e5d0043bf443adf4a5449eebffa25e9c6deb754a10d6fc
     home: https://kairos.wenisch.tech
@@ -7252,7 +7252,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.7.0
-    created: "2026-12-10T16:36:23.802942896Z"
+    created: "2026-12-11T17:30:58.313571843Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8ff676ac62b8e18497362bf6b8a15c133d05503148d40c7563e0191ad8a47193
     home: https://kairos.wenisch.tech
@@ -7317,7 +7317,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.6.0
-    created: "2026-12-10T16:36:23.802218512Z"
+    created: "2026-12-11T17:30:58.312855589Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 23bfcbea3c373b76d624bd638ac17cc76ee34f7462c7bc6399634e19c5e657a5
     home: https://kairos.wenisch.tech
@@ -7382,7 +7382,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.5.2
-    created: "2026-12-10T16:36:23.801481975Z"
+    created: "2026-12-11T17:30:58.312127683Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 82da7c975d02d8047844a94c38c185a7182934fd986349b0b7da843d00eb8bb0
     home: https://kairos.wenisch.tech
@@ -7447,7 +7447,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.5.1
-    created: "2026-12-10T16:36:23.800737363Z"
+    created: "2026-12-11T17:30:58.311359603Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 7636f30c7b5afcebbcb3e07ee0b5679f585bea2986f735704e840b8a55fb7651
     home: https://kairos.wenisch.tech
@@ -7512,7 +7512,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.4.1
-    created: "2026-12-10T16:36:23.800017838Z"
+    created: "2026-12-11T17:30:58.310529956Z"
     description: A self-hosted uptime and availability monitoring application
     digest: db5c3955e6a840357b5d2a410f78baa1cdf2102f7b67dcccf5efeb8b9db76dea
     home: https://kairos.wenisch.tech
@@ -7577,7 +7577,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.4.0
-    created: "2026-12-10T16:36:23.799235595Z"
+    created: "2026-12-11T17:30:58.308632279Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 94b68dbd582e7ecf603faca116775ee9dc36a1f49feab7db8cea9dbb4c5ef37b
     home: https://kairos.wenisch.tech
@@ -7642,7 +7642,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.2.5
-    created: "2026-12-10T16:36:23.762721069Z"
+    created: "2026-12-11T17:30:58.272190756Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 09b5f09bd210b9473571048fe12c92c893fa29fc04c6dabdfb6c2871949fd4b6
     home: https://kairos.wenisch.tech
@@ -7707,7 +7707,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.1.0
-    created: "2026-12-10T16:36:23.731760707Z"
+    created: "2026-12-11T17:30:58.240624211Z"
     description: A self-hosted uptime and availability monitoring application
     digest: af50e398940b2e6a58bdf2805d1d107f22524f6664905d54fd78b16e7105c50d
     home: https://kairos.wenisch.tech
@@ -7772,7 +7772,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.0.2
-    created: "2026-12-10T16:36:23.730327949Z"
+    created: "2026-12-11T17:30:58.239942662Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 12ab223d5293d46023da20e7bc3444c8ec45a4e26da36bff0c1244149e669ea9
     home: https://kairos.wenisch.tech
@@ -7837,7 +7837,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.0.1
-    created: "2026-12-10T16:36:23.729651785Z"
+    created: "2026-12-11T17:30:58.239246736Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 738b72db6ca48ef34c247b06e7b3516217d012bfc6a6e82e73c65050e4f57f16
     home: https://kairos.wenisch.tech
@@ -7902,7 +7902,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-12-10T16:36:23.728929936Z"
+    created: "2026-12-11T17:30:58.238548357Z"
     description: A self-hosted uptime and availability monitoring application
     digest: de8d6a31d5f9df22e106248ba6c09914cdbc9d970963660e4d90469d84a6d1bc
     home: https://kairos.wenisch.tech
@@ -7967,7 +7967,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-10T16:36:23.711278453Z"
+    created: "2026-12-11T17:30:58.220502254Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 826cc0f4fed99b4fdd0a21251d15a22f5aa5c7bf8a1bd6beedd5ec42f572d85e
     home: https://kairos.wenisch.tech
@@ -8032,7 +8032,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.15.0
-    created: "2026-12-10T16:36:23.710600597Z"
+    created: "2026-12-11T17:30:58.21976453Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 1203913690f75433f3a6b59bf6551edf35ff1fe7ebc8c4fec132c05645c41d13
     home: https://kairos.wenisch.tech
@@ -8097,7 +8097,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-10T16:36:23.709900649Z"
+    created: "2026-12-11T17:30:58.21907665Z"
     description: A self-hosted uptime and availability monitoring application
     digest: a4dabcc0c32a68c5ad103986c9e577aab5a8a58c06262f6d5ccdecc9223c747c
     home: https://kairos.wenisch.tech
@@ -8162,7 +8162,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.9
-    created: "2026-12-10T16:36:23.709181535Z"
+    created: "2026-12-11T17:30:58.218373872Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 24da4ab7a89134dd4a8271113a6ba850e396e0b089b7acc1e7b3752bd3bb722f
     home: https://kairos.wenisch.tech
@@ -8227,7 +8227,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.8
-    created: "2026-12-10T16:36:23.708476607Z"
+    created: "2026-12-11T17:30:58.217662728Z"
     description: A self-hosted uptime and availability monitoring application
     digest: ae4e43ad65ed741f1f69ce79e67a262683533772c8f32ffe90bc0bcc9d82e0c3
     home: https://kairos.wenisch.tech
@@ -8292,7 +8292,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.7
-    created: "2026-12-10T16:36:23.70777679Z"
+    created: "2026-12-11T17:30:58.21695478Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d96c4bbcb2a947edce1264cc79f65035b959d8bd04d0e61d54dd828a36f3a764
     home: https://kairos.wenisch.tech
@@ -8357,7 +8357,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.6
-    created: "2026-12-10T16:36:23.707082813Z"
+    created: "2026-12-11T17:30:58.2161981Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 7d9b920c73da271d09406b68ca918c24243b2674d9f408373234f452c0bb44dd
     home: https://kairos.wenisch.tech
@@ -8422,7 +8422,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.4
-    created: "2026-12-10T16:36:23.706406079Z"
+    created: "2026-12-11T17:30:58.215413448Z"
     description: A self-hosted uptime and availability monitoring application
     digest: be5f6e08822445fc79e0682cd4f900679f9286910ddac21fd5df842390b7e36f
     home: https://kairos.wenisch.tech
@@ -8487,7 +8487,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-12-10T16:36:23.705710429Z"
+    created: "2026-12-11T17:30:58.213744197Z"
     description: A self-hosted uptime and availability monitoring application
     digest: e3793116994a2a22e8f84c1ee31f44ff3fe45be1c0c3e9b464281a233b2853a8
     home: https://kairos.wenisch.tech
@@ -8552,7 +8552,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-10T16:36:23.704997597Z"
+    created: "2026-12-11T17:30:58.213056186Z"
     description: A self-hosted uptime and availability monitoring application
     digest: cd7ac9c40f567d5f2c1e2134cf94e78fbe28e8aef4013c35c3ca44a3a7e2a81f
     home: https://kairos.wenisch.tech
@@ -8617,7 +8617,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.10
-    created: "2026-12-10T16:36:23.698809956Z"
+    created: "2026-12-11T17:30:58.208229201Z"
     description: A self-hosted uptime and availability monitoring application
     digest: bdca0fbeb93a04c424699d86933b33383164c3a7f0ebd3bb35a76f622ba28157
     home: https://kairos.wenisch.tech
@@ -8680,7 +8680,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.8
-    created: "2026-12-10T16:36:23.70419207Z"
+    created: "2026-12-11T17:30:58.212346245Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 34d186593742c6678d2a764b47228ba1a1b1bce1242aa039e44452897b9f08dd
     home: https://github.com/wenisch-tech/Kairos
@@ -8741,7 +8741,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.7
-    created: "2026-12-10T16:36:23.702448317Z"
+    created: "2026-12-11T17:30:58.211641693Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d4e8a2789c35bf114007181f8828459f675f5aa70e672f430b87a149df730ecb
     home: https://github.com/wenisch-tech/Kairos
@@ -8802,7 +8802,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.6
-    created: "2026-12-10T16:36:23.701548883Z"
+    created: "2026-12-11T17:30:58.210972297Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 725a3c6784a5991406ab1d53e7c42d07151651d6b4718a8cc2f59a4288a63e4b
     home: https://github.com/wenisch-tech/Kairos
@@ -8863,7 +8863,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.5
-    created: "2026-12-10T16:36:23.700857521Z"
+    created: "2026-12-11T17:30:58.210251024Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 1819f3723af7f05851744017941546f1c4bfa62aa23b8dd09b21bcb3dc774bfa
     home: https://github.com/wenisch-tech/Kairos
@@ -8924,7 +8924,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.4
-    created: "2026-12-10T16:36:23.700155971Z"
+    created: "2026-12-11T17:30:58.209569365Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 21f57d47ee51682ab50908798911806291c40e677fd4684c6cc71b44729bdf8d
     home: https://github.com/wenisch-tech/Kairos
@@ -8985,7 +8985,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.12.3
-    created: "2026-12-10T16:36:23.69950252Z"
+    created: "2026-12-11T17:30:58.208906902Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 58a1e1ebf95dd3f134bce37ff43f1cafd8f070b328580bb49baf8fe1c205b82e
     home: https://github.com/wenisch-tech/Kairos
@@ -9046,7 +9046,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.11.1
-    created: "2026-12-10T16:36:23.698109547Z"
+    created: "2026-12-11T17:30:58.207493972Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d234d43efe8b8d2f144632ff3d5845a752ccab3bb1026bddbe3ff31fddf5dd20
     home: https://github.com/wenisch-tech/Kairos
@@ -9107,7 +9107,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.10.2
-    created: "2026-12-10T16:36:23.697459363Z"
+    created: "2026-12-11T17:30:58.206795412Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 1c964d12ea40cda3a4add006db696e951bde007e453809330ee71868f62a32b3
     home: https://github.com/wenisch-tech/Kairos
@@ -9168,7 +9168,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-10T16:36:23.696784863Z"
+    created: "2026-12-11T17:30:58.20606974Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 1530ed5f2e215a1d52dfff21164ed66d748713019389cdf1bf741a760b2e7cfb
     home: https://github.com/wenisch-tech/Kairos
@@ -9229,7 +9229,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-10T16:36:23.728207095Z"
+    created: "2026-12-11T17:30:58.237856388Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 044fb1548bbd0756d3d1d9e13e32c93474fcd61e251cc6313df2c24c29eb2210
     home: https://github.com/wenisch-tech/Kairos
@@ -9290,7 +9290,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.8.2
-    created: "2026-12-10T16:36:23.727519831Z"
+    created: "2026-12-11T17:30:58.237145735Z"
     description: A self-hosted uptime and availability monitoring application
     digest: b9ce1cd8cf0e0eb53f7b74f7402f63a0e1bc786f361348b6c69d14f22e247310
     home: https://github.com/wenisch-tech/Kairos
@@ -9351,7 +9351,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.8.1
-    created: "2026-12-10T16:36:23.726811868Z"
+    created: "2026-12-11T17:30:58.236437527Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 6accdb173e07747ce6270c03a97a6a1334ba2f14e7bdec083d723868af94c371
     home: https://github.com/wenisch-tech/Kairos
@@ -9412,7 +9412,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-12-10T16:36:23.726126237Z"
+    created: "2026-12-11T17:30:58.235733837Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 19b073786c76dc318897abb9741c6a77f14eee6a6f91d740bdfbfbce64b72cda
     home: https://github.com/wenisch-tech/Kairos
@@ -9473,7 +9473,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-10T16:36:23.725477576Z"
+    created: "2026-12-11T17:30:58.235013475Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 381f6bc5746af8a41ad5879978c14068a854f8c3cfa9dbda98d52acb32403c83
     home: https://github.com/wenisch-tech/Kairos
@@ -9534,7 +9534,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.9
-    created: "2026-12-10T16:36:23.724760686Z"
+    created: "2026-12-11T17:30:58.233768199Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 6b1a5151b80451a59cbb1f6fe1d4dedce70ed2e95a792ccef08c85e7158b438f
     home: https://github.com/wenisch-tech/Kairos
@@ -9595,7 +9595,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.8
-    created: "2026-12-10T16:36:23.72408817Z"
+    created: "2026-12-11T17:30:58.232656735Z"
     description: A self-hosted uptime and availability monitoring application
     digest: a2ff5e8743b42e930b9df8b7aa64055f256c8514eb573de52e5899995dc32ec3
     home: https://github.com/wenisch-tech/Kairos
@@ -9656,7 +9656,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.7
-    created: "2026-12-10T16:36:23.72341924Z"
+    created: "2026-12-11T17:30:58.231993009Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 82e4f022e67e4eff1b259e3e96c117bfa54f36cbe48ba920d38dab8ae82f885d
     home: https://github.com/wenisch-tech/Kairos
@@ -9717,7 +9717,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.6
-    created: "2026-12-10T16:36:23.722677253Z"
+    created: "2026-12-11T17:30:58.231308445Z"
     description: A self-hosted uptime and availability monitoring application
     digest: abc8a8b099914d88baecb762e80b2ad1a7001a1d8a8cb36aa676dfb50f58ee22
     home: https://github.com/wenisch-tech/Kairos
@@ -9778,7 +9778,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.5
-    created: "2026-12-10T16:36:23.721267278Z"
+    created: "2026-12-11T17:30:58.230613241Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 982b51b319bc8336713ade4695970b2291dccd71ba5e44032ca5a5812805b9c4
     home: https://github.com/wenisch-tech/Kairos
@@ -9839,7 +9839,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.4
-    created: "2026-12-10T16:36:23.720649465Z"
+    created: "2026-12-11T17:30:58.229990222Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 57979f453003a195aee6d5c95af278b83b5c8034486cb68605ebdc419b05ab8d
     home: https://github.com/wenisch-tech/Kairos
@@ -9900,7 +9900,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.5.3
-    created: "2026-12-10T16:36:23.720016924Z"
+    created: "2026-12-11T17:30:58.229350372Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 802937c3549982ce2847591c359153d531be7a4a019683306c9170a334f820a6
     home: https://github.com/wenisch-tech/Kairos
@@ -9961,7 +9961,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.8
-    created: "2026-12-10T16:36:23.71939346Z"
+    created: "2026-12-11T17:30:58.228684503Z"
     description: A self-hosted uptime and availability monitoring application
     digest: a7237446aab390eb74fd7723f987e0bacaf9cbf0d80e51f44147e8c58d59f8bd
     home: https://github.com/wenisch-tech/Kairos
@@ -10022,7 +10022,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.7
-    created: "2026-12-10T16:36:23.718753425Z"
+    created: "2026-12-11T17:30:58.22805383Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2a27768c241af715e1bafd063f452f286eb518f6d4f2c6656f731a9d4e479d30
     home: https://github.com/wenisch-tech/Kairos
@@ -10083,7 +10083,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.6
-    created: "2026-12-10T16:36:23.718102709Z"
+    created: "2026-12-11T17:30:58.227413579Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2f2f9f98fbefed5ab7fbd9534cb2f99ce910da017a937503786b215d5619c158
     home: https://github.com/wenisch-tech/Kairos
@@ -10144,7 +10144,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.5
-    created: "2026-12-10T16:36:23.717482231Z"
+    created: "2026-12-11T17:30:58.226732802Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 9a807efdce8915fef0faaba41fba328752e42b853f4525fee5f1a4390578dd1c
     home: https://github.com/wenisch-tech/Kairos
@@ -10205,7 +10205,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.4
-    created: "2026-12-10T16:36:23.716824403Z"
+    created: "2026-12-11T17:30:58.226106747Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d9a52c10f1730de60d00871a5323fccadde6df27af939ac184893b625f202aa2
     home: https://github.com/wenisch-tech/Kairos
@@ -10266,7 +10266,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.2
-    created: "2026-12-10T16:36:23.716163027Z"
+    created: "2026-12-11T17:30:58.225434086Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d3e19f765bda5dfc5c15ac9e96c68ddffdbdf1fa99adac0f01cd215b06590873
     home: https://github.com/wenisch-tech/Kairos
@@ -10327,7 +10327,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-12-10T16:36:23.715536878Z"
+    created: "2026-12-11T17:30:58.224559074Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 912e1cb955c2c69f8dce26e4eda370efa7473893825173ee275b0781178a70c1
     home: https://github.com/wenisch-tech/Kairos
@@ -10388,7 +10388,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-10T16:36:23.714841629Z"
+    created: "2026-12-11T17:30:58.223100048Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8c0bbe4df986d1d19add3862988829b9ca4602365cadddbaec06b8f8f50e34b5
     home: https://github.com/wenisch-tech/Kairos
@@ -10449,7 +10449,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-10T16:36:23.714127124Z"
+    created: "2026-12-11T17:30:58.222433818Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 01cca3e9ff0dc417fde4b15f2eecbae0af62a93d295877f3db6c2a931c66ddd0
     home: https://github.com/wenisch-tech/Kairos
@@ -10510,7 +10510,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.2.1
-    created: "2026-12-10T16:36:23.713438538Z"
+    created: "2026-12-11T17:30:58.22177404Z"
     description: A self-hosted uptime and availability monitoring application
     digest: c474cf23087846ca9e560b55e7974c7a4fd1604dd133037f77977d4a7c49bb9f
     home: https://github.com/wenisch-tech/Kairos
@@ -10571,7 +10571,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-10T16:36:23.711915873Z"
+    created: "2026-12-11T17:30:58.221146693Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 582d26049c9039470442a775713beea4b52a3e8dada0eb307068091d29d9c09c
     home: https://github.com/wenisch-tech/Kairos
@@ -10632,7 +10632,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.0.9
-    created: "2026-12-10T16:36:23.69610891Z"
+    created: "2026-12-11T17:30:58.204661208Z"
     description: A self-hosted uptime and availability monitoring application
     digest: fa200cd06992cf2145500fef1d648837c8222759d5dcb365dac694f9492b100c
     home: https://github.com/wenisch-tech/Kairos
@@ -10693,7 +10693,7 @@ entries:
         url: https://github.com/wenisch-tech/Kairos/actions
     apiVersion: v2
     appVersion: 1.0.8
-    created: "2026-12-10T16:36:23.69547648Z"
+    created: "2026-12-11T17:30:58.203795715Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8e83091de078f0dc6617d366d5e3d17d8a1df5f28b97320bbc734b427f860bcf
     home: https://github.com/wenisch-tech/Kairos
@@ -10754,7 +10754,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 1.0.7
-    created: "2026-12-10T16:36:23.694796559Z"
+    created: "2026-12-11T17:30:58.203132701Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 5ad72401ef514a7f238aa7fc953a7c6ec51dd24e8094e07c84c35268f2591b9a
     home: https://github.com/JFWenisch/Kairos
@@ -10815,7 +10815,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 1.0.4
-    created: "2026-12-10T16:36:23.693970113Z"
+    created: "2026-12-11T17:30:58.202486319Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 4f5f41c0c43f840298be89315557a7155c11494e8017b6211434bbb6008a96b6
     home: https://github.com/JFWenisch/Kairos
@@ -10876,7 +10876,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-10T16:36:23.6925518Z"
+    created: "2026-12-11T17:30:58.201829006Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8dbab0be2190c474c41073d6fba884da8e0723464b9e9307a1365604b682c797
     home: https://github.com/JFWenisch/Kairos
@@ -10937,7 +10937,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T16:36:23.691906234Z"
+    created: "2026-12-11T17:30:58.201161824Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 7de8426f68dc02770a515340aefe07bb198897fc3b0ceec88027d7ce1cbbf892
     home: https://github.com/JFWenisch/Kairos
@@ -10998,7 +10998,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-12-10T16:36:23.691253365Z"
+    created: "2026-12-11T17:30:58.200505062Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 34dc21a56d8fe867058a990ee9ba1e3b5a3c59b6bdd7ac5acd0d9940e357766c
     home: https://github.com/JFWenisch/Kairos
@@ -11059,7 +11059,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 0.14.0
-    created: "2026-12-10T16:36:23.690631464Z"
+    created: "2026-12-11T17:30:58.199883596Z"
     description: A self-hosted uptime and availability monitoring application
     digest: de09dc952d6d4471f18f7fd249055880873f0718708d1621a924c6f4300d2813
     home: https://github.com/JFWenisch/Kairos
@@ -11120,7 +11120,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 0.13.3
-    created: "2026-12-10T16:36:23.689981791Z"
+    created: "2026-12-11T17:30:58.199254666Z"
     description: A self-hosted uptime and availability monitoring application
     digest: e78295632aa9f58e776801e9594707f79c528d99f53e6aa5510d4fb9a794f7a7
     home: https://github.com/JFWenisch/Kairos
@@ -11181,7 +11181,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 0.13.2
-    created: "2026-12-10T16:36:23.689321898Z"
+    created: "2026-12-11T17:30:58.19861145Z"
     description: A self-hosted uptime and availability monitoring application
     digest: ff0917271881b0b1949fef5a05585192c9d973cbb663cfc7c0ff0cad791bb713
     home: https://github.com/JFWenisch/Kairos
@@ -11242,7 +11242,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 0.13.1
-    created: "2026-12-10T16:36:23.688693705Z"
+    created: "2026-12-11T17:30:58.1979882Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 8d636d5f32bce4b7ebff41c83716ad5ed5d5f8c1b9c7ed3884e7b677dfb51f3f
     home: https://github.com/JFWenisch/Kairos
@@ -11303,7 +11303,7 @@ entries:
         url: https://github.com/JFWenisch/Kairos/actions
     apiVersion: v2
     appVersion: 0.11.12
-    created: "2026-12-10T16:36:23.686416988Z"
+    created: "2026-12-11T17:30:58.194686269Z"
     description: A self-hosted uptime and availability monitoring application
     digest: d3e96ee26c9965c17880b4033519ea3c5aad2b17903ea98ced3dfda28b79432d
     home: https://github.com/JFWenisch/Kairos
@@ -11326,7 +11326,7 @@ entries:
     version: 0.11.12
   - apiVersion: v2
     appVersion: 0.11.9
-    created: "2026-12-10T16:36:23.688021169Z"
+    created: "2026-12-11T17:30:58.197318754Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 2c0c95e2b9ac84e4da5f395ddfee913a05feafdbd3b6a17a428aea20990b850f
     home: https://github.com/JFWenisch/Kairos
@@ -11348,7 +11348,7 @@ entries:
     version: 0.11.9
   - apiVersion: v2
     appVersion: 0.11.8
-    created: "2026-12-10T16:36:23.687502362Z"
+    created: "2026-12-11T17:30:58.196670278Z"
     description: A self-hosted uptime and availability monitoring application
     digest: e6c702e1639778234705aa0609ef2a8d656dffa06a0bcbfc2d5c9b131395086d
     home: https://github.com/JFWenisch/Kairos
@@ -11370,7 +11370,7 @@ entries:
     version: 0.11.8
   - apiVersion: v2
     appVersion: 0.11.7
-    created: "2026-12-10T16:36:23.68695402Z"
+    created: "2026-12-11T17:30:58.195240358Z"
     description: A self-hosted uptime and availability monitoring application
     digest: 3b4144a04d52d6468b631e5533bb12a940e4a6c2c56e7f4d7aeb67ed257b066a
     home: https://github.com/JFWenisch/Kairos
@@ -11413,7 +11413,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.24.6
-    created: "2026-12-10T16:36:23.838160647Z"
+    created: "2026-12-11T17:30:58.345125534Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 37608dae1a254e458342dee3306ca890cfa0fc9ce14a753a641c1ca43beb4819
@@ -11458,7 +11458,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.24.5
-    created: "2026-12-10T16:36:23.836592865Z"
+    created: "2026-12-11T17:30:58.343295003Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: fd779d509858f37fa6a0480d7fe2e8e7ca112613047e47eb2610b661238b160d
@@ -11503,7 +11503,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.24.4
-    created: "2026-12-10T16:36:23.834994665Z"
+    created: "2026-12-11T17:30:58.342238919Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: a1991a32e60404c6ecddab0a808f10bd6f946f2789a2257dddb0260343e7141b
@@ -11548,7 +11548,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.24.3
-    created: "2026-12-10T16:36:23.833134526Z"
+    created: "2026-12-11T17:30:58.341422607Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 9470248ad3a394682c56c0894f525e0098dc3781ab48ba2a7a673ec5e10e057b
@@ -11593,7 +11593,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.24.2
-    created: "2026-12-10T16:36:23.831813999Z"
+    created: "2026-12-11T17:30:58.340534972Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: da3ec8db08a6c202866f9feeab6b7e4c90d2043c3cc6a9de06f5c38c98c89d7e
@@ -11638,7 +11638,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.24.1
-    created: "2026-12-10T16:36:23.830990659Z"
+    created: "2026-12-11T17:30:58.339719202Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: ab5eee8be117bd578dad63f9d5f2812c66ce072a1d41d57a80058710c60fe643
@@ -11683,7 +11683,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.23.2
-    created: "2026-12-10T16:36:23.830186966Z"
+    created: "2026-12-11T17:30:58.338904564Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 5c63ae0b3e049ca6bd52c31f59c9af686b6f28df5b6755a60d1d02b57d390c4f
@@ -11728,7 +11728,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.23.1
-    created: "2026-12-10T16:36:23.829444378Z"
+    created: "2026-12-11T17:30:58.338051073Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 872fd869aae183d46414a463454964ad7991f1122532dc0284b976a2f3099808
@@ -11773,7 +11773,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.21.0
-    created: "2026-12-10T16:36:23.82868075Z"
+    created: "2026-12-11T17:30:58.337220685Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 32a22b052974a7966ff2108317ebd3a5c80b477dd27942b90b3fd2e562b410db
@@ -11818,7 +11818,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.20.0
-    created: "2026-12-10T16:36:23.827926149Z"
+    created: "2026-12-11T17:30:58.336454518Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: a21883390e0d0bb2da6cd327537fa2093f6c78c4635eb54d727de953b4973334
@@ -11863,7 +11863,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.19.0
-    created: "2026-12-10T16:36:23.826445922Z"
+    created: "2026-12-11T17:30:58.334981104Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 2f19dc581ad4c3824015170d3d1cf611fb3e20c47756c35fb97c49c47dc3c7f4
@@ -11908,7 +11908,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.18.0
-    created: "2026-12-10T16:36:23.825672095Z"
+    created: "2026-12-11T17:30:58.334242659Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 75e4109c0dbdbc8f177deb248db3fa719eede80b44891ae316a93f3e0d43bb1e
@@ -11953,7 +11953,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.17.0
-    created: "2026-12-10T16:36:23.824911062Z"
+    created: "2026-12-11T17:30:58.333491269Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: d1a4e279a2ff7bbbbf91b0309818dee5eafcdead0bf39512889b869bdab552c2
@@ -11998,7 +11998,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.16.1
-    created: "2026-12-10T16:36:23.824160639Z"
+    created: "2026-12-11T17:30:58.332711556Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: fee652d0bcb67fd504af07380bd5461903e1394d8913f0962ec0240c43a5aa15
@@ -12043,7 +12043,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.16.0
-    created: "2026-12-10T16:36:23.82341212Z"
+    created: "2026-12-11T17:30:58.33110872Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 188cbdacd02b11cb0253cb4f1b25dd4e11c0d0cbee95ff5c115ab45b35ef456a
@@ -12088,7 +12088,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-12-10T16:36:23.822507636Z"
+    created: "2026-12-11T17:30:58.329943013Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 8b8f52414895f024c984b42b7949a9ad114253bd723e02846fe3d9a14ff24e3e
@@ -12133,7 +12133,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.14.0
-    created: "2026-12-10T16:36:23.820737301Z"
+    created: "2026-12-11T17:30:58.329172758Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 7f706ba1ecdffc655e4c45bee1a8ad8530f0e54634747c0898b4cb33de5f337f
@@ -12178,7 +12178,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.13.0
-    created: "2026-12-10T16:36:23.819620067Z"
+    created: "2026-12-11T17:30:58.328431498Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 891cd4931d5a19adac5364b0905c2f8eb367f8c5fb6daf943d1a352c488add3e
@@ -12223,7 +12223,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-12-10T16:36:23.818873952Z"
+    created: "2026-12-11T17:30:58.327660241Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 2ce687648d1bb894544f7f721ba485fc432663c05519eb6e6a26ca8a797bf73e
@@ -12268,7 +12268,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-12-10T16:36:23.818121625Z"
+    created: "2026-12-11T17:30:58.32690801Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 0bec949aafac590996072ef380d84615a9ab3c59f2a231bae8f05563396cced3
@@ -12313,7 +12313,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.10.0
-    created: "2026-12-10T16:36:23.817379207Z"
+    created: "2026-12-11T17:30:58.326130251Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: faf893a33d27fe946dfb48b5826dd3625871e59560b3a7f5dd39cf7769a18841
@@ -12358,7 +12358,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-10T16:36:23.848386972Z"
+    created: "2026-12-11T17:30:58.35038521Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: ac27377cb190a1c72e7db6da5b2b7595c3d3ee16a00d15f176262cc81117f0ff
@@ -12403,7 +12403,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.8.1
-    created: "2026-12-10T16:36:23.846878211Z"
+    created: "2026-12-11T17:30:58.349609405Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: c81a8130ef9cd2f48087de792b153fc2468bcc95fe1a0bca42aa703a1ae15a0e
@@ -12448,7 +12448,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-10T16:36:23.845424133Z"
+    created: "2026-12-11T17:30:58.348885517Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 8d7afe36e65911f49004dfdc8cedc14b2d1227364364ddf427351bd1d406bf5e
@@ -12493,7 +12493,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-10T16:36:23.84401497Z"
+    created: "2026-12-11T17:30:58.348135009Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 3bd62581d8ea51a8b8559a29f6e9f5cea3a8fdb49abebf0094ff8e5a062bcb07
@@ -12538,7 +12538,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-10T16:36:23.842521718Z"
+    created: "2026-12-11T17:30:58.34738947Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 536c48daf7f05cb2301f982279b1e82e3a4b6d571350129607a32f2e51ce74c4
@@ -12583,7 +12583,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-10T16:36:23.841054936Z"
+    created: "2026-12-11T17:30:58.346643802Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 142bce0a3696923d612347c5b2060790248a96ffb2dc45a525aa7828be9baa9e
@@ -12628,7 +12628,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-10T16:36:23.839581813Z"
+    created: "2026-12-11T17:30:58.34590163Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 653f9a98d9796358454704158ce09d1ae6c37cebcf52a9bb601247a1e52be3e0
@@ -12673,7 +12673,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-10T16:36:23.827170256Z"
+    created: "2026-12-11T17:30:58.33568293Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 426f7afaa6893a8c33c40146f92865bc16b9dc65f7547eb97137523ebb565213
@@ -12718,7 +12718,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/Petri
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-10T16:36:23.816609658Z"
+    created: "2026-12-11T17:30:58.325379192Z"
     description: Self-hosted agentic coding harness, multi-agent orchestrator and
       development environment
     digest: 58352a7f12d2d64e94a862505acd8842f6925ad5477e240ea735497d9a79e1fa
@@ -12751,7 +12751,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.20
-    created: "2026-12-10T16:36:23.876941517Z"
+    created: "2026-12-11T17:30:58.377168823Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: e6b59c11b699a11e083373a7f98a69fcdb61a9549a9eaa3a7880b706adea5b86
@@ -12781,7 +12781,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.19
-    created: "2026-12-10T16:36:23.874994604Z"
+    created: "2026-12-11T17:30:58.373661063Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5d9e69364650c3fdc4f297b56f7991ad981ea99d4aec08f4bd027c1ba9e10996
@@ -12811,7 +12811,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.18
-    created: "2026-12-10T16:36:23.87315057Z"
+    created: "2026-12-11T17:30:58.37235851Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 556572a777c1e450541995f6acd19ab896c75fd9ac1378bb490708dd5d7a9bd2
@@ -12841,7 +12841,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.17
-    created: "2026-12-10T16:36:23.872065907Z"
+    created: "2026-12-11T17:30:58.371523313Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 45a6786c23d4ac4a9a54597dd0bf6a5ae1c4a4ee68302187535d5c7767d5bbc1
@@ -12871,7 +12871,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.15
-    created: "2026-12-10T16:36:23.871101722Z"
+    created: "2026-12-11T17:30:58.370570515Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5cacf20df3d4689d41cd3bcacee8e0e563a4739d060ff802384134c33638729f
@@ -12901,7 +12901,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.14
-    created: "2026-12-10T16:36:23.869680977Z"
+    created: "2026-12-11T17:30:58.369132668Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: b42b9cc908211d027e59ca63a68cf7c3ddceb21596b1f534b628ad6df3f717dd
@@ -12931,7 +12931,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.10
-    created: "2026-12-10T16:36:23.868183116Z"
+    created: "2026-12-11T17:30:58.367750085Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 002345230d064a836e0eddab9505ac710ccd4bff0da8ae118af09c71ae71ed77
@@ -12961,7 +12961,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.9
-    created: "2026-12-10T16:36:23.881623834Z"
+    created: "2026-12-11T17:30:58.381886734Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 20c25eb56ff93e27f8f9ba74ab4626354ab28e982307b62fd5433bd20967689b
@@ -12991,7 +12991,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.7
-    created: "2026-12-10T16:36:23.880852532Z"
+    created: "2026-12-11T17:30:58.381116819Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 19264dd844eefdc46b75e8808562b90c6c1814a72fe0a6d4d206f6b555ec4fc4
@@ -13021,7 +13021,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.6
-    created: "2026-12-10T16:36:23.88005509Z"
+    created: "2026-12-11T17:30:58.380344741Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: e7b82e702a5d9ee836174ec3bb11eaf0aa15d46889c66ca7865c69843a9e7288
@@ -13051,7 +13051,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.5
-    created: "2026-12-10T16:36:23.87926388Z"
+    created: "2026-12-11T17:30:58.379574556Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 247f3d368e48b94d374b6fb70ebcc2240d69a84ed4e292912a483a85e523413b
@@ -13081,7 +13081,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.4
-    created: "2026-12-10T16:36:23.878518577Z"
+    created: "2026-12-11T17:30:58.378816424Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 2f8b7bdc8c09ce46e0e5f9b7266e051d2ee79d1ea3bd0cd412535cd3543c54c4
@@ -13111,7 +13111,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.3
-    created: "2026-12-10T16:36:23.877728409Z"
+    created: "2026-12-11T17:30:58.378013788Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: c776efa9fca22a941ca3e93c11072473c290af43819384222be740e8a7b3d171
@@ -13141,7 +13141,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.2
-    created: "2026-12-10T16:36:23.876101997Z"
+    created: "2026-12-11T17:30:58.375680451Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5bb1477c5bf7b2a2f6ae97e6869fefdc01415c6d248153a31b0169c652b20071
@@ -13171,7 +13171,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.1
-    created: "2026-12-10T16:36:23.866668214Z"
+    created: "2026-12-11T17:30:58.366241465Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 49373ef3c08e1004b024dada6e0d5e69f13728bc2df86fca35b0e33a29410a05
@@ -13201,7 +13201,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-12-10T16:36:23.865183558Z"
+    created: "2026-12-11T17:30:58.364706165Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 942598077e0d16dbd23e6208906d19e79f60a0f996b78810d36f30ac2ae37415
@@ -13231,7 +13231,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-12-10T16:36:23.863674307Z"
+    created: "2026-12-11T17:30:58.363197485Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: f9d2aed7b4d7905e03e707223b109c060024637c16e7626d738bfc797f2010dd
@@ -13261,7 +13261,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.10.5
-    created: "2026-12-10T16:36:23.862203407Z"
+    created: "2026-12-11T17:30:58.361722087Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5f0cfc7e3162be6afd8017e5d5a59067f148b3bc151ea75b655d6f3e6e200d89
@@ -13291,7 +13291,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.10.4
-    created: "2026-12-10T16:36:23.860739571Z"
+    created: "2026-12-11T17:30:58.360350644Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 978256e49c5cf6feab09067c0739be66c228bc7ba4569f0b8c259afa9efaac57
@@ -13321,7 +13321,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.10.3
-    created: "2026-12-10T16:36:23.859318114Z"
+    created: "2026-12-11T17:30:58.358819602Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 98c9bb25a840d4dcee06a83ac4156022203461e1f5b2fbd3066ceff502f03373
@@ -13351,7 +13351,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.10.2
-    created: "2026-12-10T16:36:23.857790979Z"
+    created: "2026-12-11T17:30:58.357293138Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 39589097a60a9d4261fa1dadc9e9b57fec23c8ca820a39c303530584e2252b98
@@ -13381,7 +13381,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.10.1
-    created: "2026-12-10T16:36:23.856268502Z"
+    created: "2026-12-11T17:30:58.355860151Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 41b0d65eff1b3f3fdcd9b255b4a4f7acfe0251b6fabe5073b5caac8791f5af1b
@@ -13411,7 +13411,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.10.0
-    created: "2026-12-10T16:36:23.854619808Z"
+    created: "2026-12-11T17:30:58.354186271Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 735c575df0e77c92908e676fa22687f776cc8521c351b3c483e96f7dd550af47
@@ -13441,7 +13441,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.9.1
-    created: "2026-12-10T16:36:23.905035222Z"
+    created: "2026-12-11T17:30:58.405714234Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 098b971779656f546a0d99d96755b98d874cc13ef4089baf2e26daea3db8ddc0
@@ -13471,7 +13471,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-10T16:36:23.904249383Z"
+    created: "2026-12-11T17:30:58.404950922Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 2f5f456176406e2cffa5b8bccfe1649cac78a77e018ae79d98e6f035a9a16914
@@ -13501,7 +13501,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.13
-    created: "2026-12-10T16:36:23.898938743Z"
+    created: "2026-12-11T17:30:58.399839243Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 61025736a241437cba622a799b3954ee2da97c7513ff5b7d8a6ae33934b4dc3d
@@ -13531,7 +13531,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.9
-    created: "2026-12-10T16:36:23.903495974Z"
+    created: "2026-12-11T17:30:58.404181759Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: f8dee07f676bd00b21f1cee787989bf3b50b36f878a516edfb5a307b8322133f
@@ -13561,7 +13561,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.8
-    created: "2026-12-10T16:36:23.902784124Z"
+    created: "2026-12-11T17:30:58.403479161Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 911136292f11b0e70bd07567bd2865d3bbae052d9d60c9253ae0b8940217a89c
@@ -13591,7 +13591,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.7
-    created: "2026-12-10T16:36:23.901834015Z"
+    created: "2026-12-11T17:30:58.402775782Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: f62a21864aea3d58ae57e37eab3e8779055b35c51e11bc9b78478597b224f8fc
@@ -13621,7 +13621,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-10T16:36:23.90099758Z"
+    created: "2026-12-11T17:30:58.402078454Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: bac2fa4256ebab80d57cd6bdd04ebd6faafb7d0c924889cd349ecc9b0c288e2a
@@ -13651,7 +13651,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.3
-    created: "2026-12-10T16:36:23.900317008Z"
+    created: "2026-12-11T17:30:58.401349867Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 660e105701efae0d0f13a83d79b0c54fcec4eb22e63ace1499be56aa1ff7a91b
@@ -13681,7 +13681,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.2
-    created: "2026-12-10T16:36:23.899651065Z"
+    created: "2026-12-11T17:30:58.400603266Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5ce7604fcca330717a9ecfe822c83ec4857dc020525fc2e1733f40f7ddc68330
@@ -13711,7 +13711,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.1
-    created: "2026-12-10T16:36:23.898205182Z"
+    created: "2026-12-11T17:30:58.398032374Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 8ed5cfe3a9543d067cb1421fdf6a9c3975f4f909690e1c820165c977c9285673
@@ -13741,7 +13741,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-10T16:36:23.896532585Z"
+    created: "2026-12-11T17:30:58.39733737Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5f6783c6d8336ad1f50a08d49ea9a8e033ae790e381bb9de6aac6194771d6412
@@ -13771,7 +13771,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.7.2
-    created: "2026-12-10T16:36:23.895842095Z"
+    created: "2026-12-11T17:30:58.396652706Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5517b16168d6e9d2af07cb12e29e7168348fe580a6e58fe34f594732dca64a94
@@ -13801,7 +13801,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-10T16:36:23.895158118Z"
+    created: "2026-12-11T17:30:58.395965567Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 06f1f864e4222f509688aa3a54eaffffd251b2c36d77e1ec474bdf573732faa2
@@ -13831,7 +13831,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-10T16:36:23.894479029Z"
+    created: "2026-12-11T17:30:58.395256547Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 12477c2721d81c2db59614314ae5b62fd3342aa97f1b6fc351f2c13bc8914a7f
@@ -13861,7 +13861,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.6.4
-    created: "2026-12-10T16:36:23.893756488Z"
+    created: "2026-12-11T17:30:58.394571352Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 549ae31d5f36050484005a8c3f86143fa815404d23baf93da68d89917a185887
@@ -13891,7 +13891,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-10T16:36:23.893079654Z"
+    created: "2026-12-11T17:30:58.393892308Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: d5bb4cca59f5a1ce298fadafa55c3c3286dfac2712058bdb3cd52fbeb1703514
@@ -13921,7 +13921,7 @@ entries:
       artifacthub.io/logoURL: https://raw.githubusercontent.com/wenisch-tech/proxera/main/docs/img/proxera.png
     apiVersion: v2
     appVersion: 0.6.2
-    created: "2026-12-10T16:36:23.892404202Z"
+    created: "2026-12-11T17:30:58.393202995Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 2678f0e68d5e86f14a4fe45af022aff4a91a04648e7033ca6a6a5365ffe9e4ac
@@ -13944,7 +13944,7 @@ entries:
     version: 0.6.2
   - apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-10T16:36:23.89170204Z"
+    created: "2026-12-11T17:30:58.392497341Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 4f950986985694489e19d595321a9fd19b00a966c0038c6136f27c31ec9c3102
@@ -13967,7 +13967,7 @@ entries:
     version: 0.6.1
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-10T16:36:23.891045594Z"
+    created: "2026-12-11T17:30:58.391810773Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: a999d6542ddfdffd29e55ac821eaa27e453b8ae7ce90bcf4b586cd9cc72b9f09
@@ -13990,7 +13990,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.5.2
-    created: "2026-12-10T16:36:23.890397514Z"
+    created: "2026-12-11T17:30:58.391130567Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: e4349dd3b5062b9d122ca8d6fbc51df29d955e82c279cb685232a348661fb3ba
@@ -14013,7 +14013,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: 0.5.1
-    created: "2026-12-10T16:36:23.889713536Z"
+    created: "2026-12-11T17:30:58.390415886Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 3439dd1f948114fed86db90b77205b2964c3e8f6ae771a3ad622f1af6a3fbe2b
@@ -14036,7 +14036,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-10T16:36:23.889017044Z"
+    created: "2026-12-11T17:30:58.389656552Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 6abb370f9bf074847a1415cb0cd9cca9e08b0e40fe74cd163b7e859a3b6411a3
@@ -14059,7 +14059,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-10T16:36:23.888275478Z"
+    created: "2026-12-11T17:30:58.388831214Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: dd34cda742861f3a94652758b5072ea085cfa3d91688080a00472eb7c07f2169
@@ -14082,7 +14082,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.3.4
-    created: "2026-12-10T16:36:23.887575871Z"
+    created: "2026-12-11T17:30:58.386911429Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5ce91a3f54d16ee54eab49a51d9457ec06341beb09cf27a92d820d7c51228ced
@@ -14105,7 +14105,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: 0.3.2
-    created: "2026-12-10T16:36:23.886522217Z"
+    created: "2026-12-11T17:30:58.386178054Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 20bdde504b96c90cdbd71f35da38a865d69fdf5f5e6b5bcf64295212b4ab7707
@@ -14128,7 +14128,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 0.3.1
-    created: "2026-12-10T16:36:23.885063891Z"
+    created: "2026-12-11T17:30:58.385447403Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 5c3918525dc413c049e99b690663b90df1eb9b83fe9e1c8ba4e80ac96d0ac38b
@@ -14151,7 +14151,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-10T16:36:23.884395883Z"
+    created: "2026-12-11T17:30:58.384741399Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 0cbb44a2d9c3f89d135d3dd936d016e9377bd41e6d4bc260b80fcf48192b03cd
@@ -14174,7 +14174,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.2.2
-    created: "2026-12-10T16:36:23.883704963Z"
+    created: "2026-12-11T17:30:58.384050032Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 0fd8a5dc435d719150e22789aa0c807e1d348367ca2a28fa03bc271fda7a8645
@@ -14197,7 +14197,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 0.2.1
-    created: "2026-12-10T16:36:23.883008541Z"
+    created: "2026-12-11T17:30:58.383348947Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 16910486a17dbf5c79b0e8ee0946612dfbeb61d84532d2c88a3e2e10899d2180
@@ -14220,7 +14220,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-10T16:36:23.882300218Z"
+    created: "2026-12-11T17:30:58.382619388Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 2bb2b05f51d14910ee2ad8374a0f3618b79929ba8f1bc9059a199e78ac9e14c8
@@ -14243,7 +14243,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-10T16:36:23.852230309Z"
+    created: "2026-12-11T17:30:58.353388134Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: d0f9aff47bf84bdca718dee81848328a7005287c73dd9fc836eca1f5179f5974
@@ -14266,7 +14266,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-10T16:36:23.851543365Z"
+    created: "2026-12-11T17:30:58.352674295Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: 0686eac5a1987c9751dbff0760a32565984ed27276b04df062b39127ab36553b
@@ -14289,7 +14289,7 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.21
-    created: "2026-12-10T16:36:23.850805265Z"
+    created: "2026-12-11T17:30:58.351967098Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: b979960c4c9154e71dabbc7bd100cb3b6952995b8ca2ad36ce127c349bf4e2df
@@ -14312,7 +14312,7 @@ entries:
     version: 0.0.21
   - apiVersion: v2
     appVersion: 0.0.20
-    created: "2026-12-10T16:36:23.849791506Z"
+    created: "2026-12-11T17:30:58.351239012Z"
     description: Self-hosted reverse tunnel — expose LAN services to the internet
       over a secure WebSocket tunnel
     digest: cc7aebb8403dfd60b36b6d1c534be273fe16c0660575317512be380c8d370f9a
@@ -14336,7 +14336,7 @@ entries:
   proxera-agent:
   - apiVersion: v2
     appVersion: 0.4.4
-    created: "2026-12-10T16:36:23.910833683Z"
+    created: "2026-12-11T17:30:58.411011912Z"
     description: Proxera tunnel client
     digest: de3b0eaa27398a672faf407c927455114665bf7f7d292e57fc9dda3cb89db334
     name: proxera-agent
@@ -14346,7 +14346,7 @@ entries:
     version: 0.4.4
   - apiVersion: v2
     appVersion: 0.4.3
-    created: "2026-12-10T16:36:23.910583612Z"
+    created: "2026-12-11T17:30:58.410743047Z"
     description: Proxera tunnel client
     digest: fe98977036376e8418e14e83704bd007dc7980d93c0b4c149b3b38612a3f4fff
     name: proxera-agent
@@ -14356,7 +14356,7 @@ entries:
     version: 0.4.3
   - apiVersion: v2
     appVersion: 0.4.1
-    created: "2026-12-10T16:36:23.910316509Z"
+    created: "2026-12-11T17:30:58.410514007Z"
     description: Proxera tunnel client
     digest: 5b96e08ef0b49ab29a2f238f53b42f69939383ae746132757e526285ad5014de
     name: proxera-agent
@@ -14366,7 +14366,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-10T16:36:23.910089161Z"
+    created: "2026-12-11T17:30:58.410283956Z"
     description: Proxera tunnel client
     digest: d9d5289e32bb85e270d7eab3892397a7eced2d82d32ccf7fd8c18df11c54f040
     name: proxera-agent
@@ -14376,7 +14376,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.3.7
-    created: "2026-12-10T16:36:23.909855792Z"
+    created: "2026-12-11T17:30:58.410044797Z"
     description: Proxera tunnel client
     digest: 03ef5aaa77671f2f8add17d5b01e2b87e5fcb2dd9bd305417aeb570ed5724bd4
     name: proxera-agent
@@ -14386,7 +14386,7 @@ entries:
     version: 0.3.7
   - apiVersion: v2
     appVersion: 0.3.6
-    created: "2026-12-10T16:36:23.909556057Z"
+    created: "2026-12-11T17:30:58.40967276Z"
     description: Proxera tunnel client
     digest: 03e03731804b83f7a9a0654d51e1af51151e4680b7ccc403f625f85bbc83bf3e
     name: proxera-agent
@@ -14396,7 +14396,7 @@ entries:
     version: 0.3.6
   - apiVersion: v2
     appVersion: 0.3.4
-    created: "2026-12-10T16:36:23.90894256Z"
+    created: "2026-12-11T17:30:58.409121936Z"
     description: Proxera tunnel client
     digest: db1abd687d31643857805304c9bf01d97a91c43eddf520a2e961f01ee935f0b3
     name: proxera-agent
@@ -14406,7 +14406,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: 0.3.3
-    created: "2026-12-10T16:36:23.908423743Z"
+    created: "2026-12-11T17:30:58.408541828Z"
     description: Proxera tunnel client
     digest: 063bb1510a3fc97466e50a24051c99db3535a0edda61a0c848d10e4858883406
     name: proxera-agent
@@ -14416,7 +14416,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: 0.3.1
-    created: "2026-12-10T16:36:23.907878336Z"
+    created: "2026-12-11T17:30:58.408162236Z"
     description: Proxera tunnel client
     digest: 888fdf02f619eb498398130514078756c5f9a5f4f04307202123900e68806e44
     name: proxera-agent
@@ -14426,7 +14426,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-10T16:36:23.907305357Z"
+    created: "2026-12-11T17:30:58.407933818Z"
     description: Proxera tunnel client
     digest: d357a3d370a0f707278f2c21df6f169bccfeabce7402209554c02548c8161238
     name: proxera-agent
@@ -14436,7 +14436,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-10T16:36:23.906913179Z"
+    created: "2026-12-11T17:30:58.407688768Z"
     description: Proxera tunnel client
     digest: fab63194edd5e2fea88a5395cefbf00f03650b0acb474bfbe6b94bbfe4e18e82
     name: proxera-agent
@@ -14446,7 +14446,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-10T16:36:23.906692433Z"
+    created: "2026-12-11T17:30:58.407456162Z"
     description: Proxera tunnel client
     digest: cdcdf7e1d8b5cb0a77560dc102af2b64de42501acebf3b3603974510db95f91f
     name: proxera-agent
@@ -14456,7 +14456,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-10T16:36:23.906462359Z"
+    created: "2026-12-11T17:30:58.407219928Z"
     description: Proxera tunnel client
     digest: 13628e2018dbe64bc0aebbf1e316677cb4013911b56166dd2302ecbf4d39c74e
     name: proxera-agent
@@ -14466,7 +14466,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-10T16:36:23.906219292Z"
+    created: "2026-12-11T17:30:58.406985689Z"
     description: Proxera tunnel client
     digest: f8d7dc4244e47bf87268c7766ab2b3fabc23501a039ea0067ddf1a198ccd2fd7
     name: proxera-agent
@@ -14476,7 +14476,7 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: 0.0.11
-    created: "2026-12-10T16:36:23.905533551Z"
+    created: "2026-12-11T17:30:58.406236914Z"
     description: Proxera tunnel client
     digest: 20d49ac985e1702ca30ad64f977469c3fb21eabf9ab442de4c89abadb4c258a1
     name: proxera-agent
@@ -14486,7 +14486,7 @@ entries:
     version: 0.0.11
   - apiVersion: v2
     appVersion: 0.0.10
-    created: "2026-12-10T16:36:23.905275795Z"
+    created: "2026-12-11T17:30:58.405977377Z"
     description: Proxera tunnel client
     digest: 9b357f2dfd56c42e7193ff0d43225114123b4aea0768a645d12f919babedcf5c
     name: proxera-agent
@@ -14496,7 +14496,7 @@ entries:
     version: 0.0.10
   - apiVersion: v2
     appVersion: 0.0.9
-    created: "2026-12-10T16:36:23.905993957Z"
+    created: "2026-12-11T17:30:58.406728927Z"
     description: Proxera tunnel client
     digest: b3f0c61bcb4cc95cd3a03fb2997bc3d316cd02eaed50d8575a9ac143e4a8be07
     name: proxera-agent
@@ -14506,7 +14506,7 @@ entries:
     version: 0.0.9
   - apiVersion: v2
     appVersion: 0.0.8
-    created: "2026-12-10T16:36:23.905748746Z"
+    created: "2026-12-11T17:30:58.406472366Z"
     description: Proxera tunnel client
     digest: dcae243fbaf8302f903be4892af48bba6b2bcbccea4115ced7b230acf256442f
     name: proxera-agent
@@ -14541,8 +14541,56 @@ entries:
           url: https://raw.githubusercontent.com/wenisch-tech/s3webui/main/docs/.img/bucket-dashboard.png
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
+    appVersion: 1.15.4
+    created: "2026-12-11T17:30:58.448994721Z"
+    description: A graphical web interface for S3 object storage
+    digest: fd734ba4ed1b2654f8ebc3aca6b315b937bfd9c70600b3099daed38c9ed5609e
+    home: https://github.com/wenisch-tech/s3webui
+    icon: https://raw.githubusercontent.com/wenisch-tech/s3webui/main/src/main/resources/static/img/logo.png
+    keywords:
+    - s3
+    - object-storage
+    - minio
+    - webui
+    kubeVersion: '>=1.20.0-0'
+    maintainers:
+    - name: Jean-Fabian Wenisch
+      url: https://github.com/JFWenisch
+    name: s3webui
+    sources:
+    - https://github.com/wenisch-tech/s3webui
+    type: application
+    urls:
+    - https://charts.wenisch.tech/s3webui/s3webui-1.15.4.tgz
+    version: 1.15.4
+  - annotations:
+      artifacthub.io/category: storage
+      artifacthub.io/images: |
+        - name: s3webui
+          image: ghcr.io/wenisch-tech/s3webui:latest
+      artifacthub.io/license: AGPL-3.0
+      artifacthub.io/links: |
+        - name: GitHub Repository
+          url: https://github.com/wenisch-tech/s3webui
+        - name: Documentation
+          url: https://github.com/wenisch-tech/s3webui/blob/main/docs/README.md
+        - name: Container Registry
+          url: https://github.com/wenisch-tech/s3webui/pkgs/container/s3webui
+      artifacthub.io/maintainers: |
+        - name: Jean-Fabian Wenisch
+          email: jean-fabian@wenisch.tech
+      artifacthub.io/prerelease: "false"
+      artifacthub.io/screenshots: |
+        - title: Product tour (dark theme)
+          url: https://raw.githubusercontent.com/wenisch-tech/s3webui/main/docs/.img/s3webui-tour-dark.gif
+        - title: Product tour (light theme)
+          url: https://raw.githubusercontent.com/wenisch-tech/s3webui/main/docs/.img/s3webui-tour.gif
+        - title: Bucket dashboard
+          url: https://raw.githubusercontent.com/wenisch-tech/s3webui/main/docs/.img/bucket-dashboard.png
+      org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
+    apiVersion: v2
     appVersion: 1.15.3
-    created: "2026-12-10T16:36:23.946939607Z"
+    created: "2026-12-11T17:30:58.447970219Z"
     description: A graphical web interface for S3 object storage
     digest: 1402e0c5ad61729354dc1b74b3e7eed38164a8443594739f8e30224d9e459ff4
     home: https://github.com/wenisch-tech/s3webui
@@ -14590,7 +14638,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.15.2
-    created: "2026-12-10T16:36:23.94592185Z"
+    created: "2026-12-11T17:30:58.446943403Z"
     description: A graphical web interface for S3 object storage
     digest: 387fcc34c861e39bc1ad54d880f4081077cbbfb2b87be496c74d3ab7496b3aae
     home: https://github.com/wenisch-tech/s3webui
@@ -14638,7 +14686,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.15.1
-    created: "2026-12-10T16:36:23.944874939Z"
+    created: "2026-12-11T17:30:58.445879687Z"
     description: A graphical web interface for S3 object storage
     digest: 733a8ab77a59b2de3ba53811091af127cf47be72a7cbdc413c857f612b9d1339
     home: https://github.com/wenisch-tech/s3webui
@@ -14686,7 +14734,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.15.0
-    created: "2026-12-10T16:36:23.943750472Z"
+    created: "2026-12-11T17:30:58.444524826Z"
     description: A graphical web interface for S3 object storage
     digest: fdba3ec930c50417c9e7e5ae196984eaa024b7e3b7f54c4c56547346ec165ddc
     home: https://github.com/wenisch-tech/s3webui
@@ -14734,7 +14782,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-10T16:36:23.941734519Z"
+    created: "2026-12-11T17:30:58.442562965Z"
     description: A graphical web interface for S3 object storage
     digest: 1ae629c1bf18aff44de92bc3eaa51b2ce4d4d1228b9e41239c2a7767af49b34c
     home: https://github.com/wenisch-tech/s3webui
@@ -14782,7 +14830,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.13.3
-    created: "2026-12-10T16:36:23.940848441Z"
+    created: "2026-12-11T17:30:58.441635596Z"
     description: A graphical web interface for S3 object storage
     digest: 838e17dea13a19db201297c5c7ab6254a59a76a5da3b18b1e6b9a5fbf8112d0b
     home: https://github.com/wenisch-tech/s3webui
@@ -14830,7 +14878,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.13.2
-    created: "2026-12-10T16:36:23.939962112Z"
+    created: "2026-12-11T17:30:58.440733894Z"
     description: A graphical web interface for S3 object storage
     digest: 58f3bb417942c658104329ef0df84db6406e99f2a988220acceb1932ff56964e
     home: https://github.com/wenisch-tech/s3webui
@@ -14878,7 +14926,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-12-10T16:36:23.939052649Z"
+    created: "2026-12-11T17:30:58.439821011Z"
     description: A graphical web interface for S3 object storage
     digest: 82e61a3884a65d13bbadba3d32b9a8689386857151442bba6c2d57a870bc16db
     home: https://github.com/wenisch-tech/s3webui
@@ -14926,7 +14974,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-10T16:36:23.93816084Z"
+    created: "2026-12-11T17:30:58.438910714Z"
     description: A graphical web interface for S3 object storage
     digest: e8f9768caaa0943409d5b5bb601e6a603eaee176915b8eb30893e75f6e436090
     home: https://github.com/wenisch-tech/s3webui
@@ -14974,7 +15022,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.12.3
-    created: "2026-12-10T16:36:23.937270965Z"
+    created: "2026-12-11T17:30:58.437902432Z"
     description: A graphical web interface for S3 object storage
     digest: e4710ee8780591782fdb4c84b4a087728691fc22a14c3fc955e9b5079995a7fe
     home: https://github.com/wenisch-tech/s3webui
@@ -15022,7 +15070,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.12.1
-    created: "2026-12-10T16:36:23.936378023Z"
+    created: "2026-12-11T17:30:58.436996163Z"
     description: A graphical web interface for S3 object storage
     digest: 289ef43ce17592d12469a73af397693afa38576d7143e727b6ecd4bdb443e937
     home: https://github.com/wenisch-tech/s3webui
@@ -15070,7 +15118,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.12.0
-    created: "2026-12-10T16:36:23.93533551Z"
+    created: "2026-12-11T17:30:58.436090494Z"
     description: A graphical web interface for S3 object storage
     digest: e8a5286519d82c74ee58d411167f82cfbe38110972c0c927ba7146a030db50a0
     home: https://github.com/wenisch-tech/s3webui
@@ -15118,7 +15166,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.11.4
-    created: "2026-12-10T16:36:23.93446448Z"
+    created: "2026-12-11T17:30:58.435189794Z"
     description: A graphical web interface for S3 object storage
     digest: 1c670c2c963890c5e29562b763eec7602afe7134d39da71939a2a3f9916cc547
     home: https://github.com/wenisch-tech/s3webui
@@ -15166,7 +15214,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.11.3
-    created: "2026-12-10T16:36:23.933569485Z"
+    created: "2026-12-11T17:30:58.434289976Z"
     description: A graphical web interface for S3 object storage
     digest: cd67d6532d10e747a7ac9499abe0f7b7db5f284ef0c5f916627b6850abf6ec0b
     home: https://github.com/wenisch-tech/s3webui
@@ -15214,7 +15262,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.11.2
-    created: "2026-12-10T16:36:23.932672346Z"
+    created: "2026-12-11T17:30:58.433366294Z"
     description: A graphical web interface for S3 object storage
     digest: 6350561569b11e2bebd865c2372c102f37db2f58a470205d1df4699f61a3adcd
     home: https://github.com/wenisch-tech/s3webui
@@ -15262,7 +15310,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.11.1
-    created: "2026-12-10T16:36:23.931755439Z"
+    created: "2026-12-11T17:30:58.432351951Z"
     description: A graphical web interface for S3 object storage
     digest: 1e3477905a2ce962fba0851508c1dcc2347170cdb2097f50747db06b489973c1
     home: https://github.com/wenisch-tech/s3webui
@@ -15310,7 +15358,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-10T16:36:23.930319876Z"
+    created: "2026-12-11T17:30:58.430231165Z"
     description: A graphical web interface for S3 object storage
     digest: f6b6c4c5fed12ad899635679856fb8fbd68fb31ab03e81106f5782137d1e3aa9
     home: https://github.com/wenisch-tech/s3webui
@@ -15358,7 +15406,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-10T16:36:23.929049735Z"
+    created: "2026-12-11T17:30:58.429326408Z"
     description: A graphical web interface for S3 object storage
     digest: a1ab4c445326b0a1434bc4edc4bb94c230ca6d41fff490022866fa7f900b2c9e
     home: https://github.com/wenisch-tech/s3webui
@@ -15394,7 +15442,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.9.2
-    created: "2026-12-10T16:36:23.972949902Z"
+    created: "2026-12-11T17:30:58.475420886Z"
     description: A graphical web interface for S3 object storage
     digest: 27ef0369efc35ace10a93154777a6ac15287ce639b517ac5bdc6162630ca3266
     home: https://github.com/wenisch-tech/s3webui
@@ -15428,7 +15476,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.9.1
-    created: "2026-12-10T16:36:23.972112094Z"
+    created: "2026-12-11T17:30:58.474574118Z"
     description: A graphical web interface for S3 object storage
     digest: 773003491c558d3b7d47d214650503c068feba2088cae118180cb17ff1184973
     home: https://github.com/wenisch-tech/s3webui
@@ -15462,7 +15510,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-10T16:36:23.971283193Z"
+    created: "2026-12-11T17:30:58.473688326Z"
     description: A graphical web interface for S3 object storage
     digest: dce5aa9015c3411dc0850339a5035a60ea53514b8eed4cce302ea0eeeb1ee7c9
     home: https://github.com/wenisch-tech/s3webui
@@ -15496,7 +15544,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.8.0
-    created: "2026-12-10T16:36:23.970467708Z"
+    created: "2026-12-11T17:30:58.472811101Z"
     description: A graphical web interface for S3 object storage
     digest: 5d7c611377ac34ec7a8458c1077a7dc360b73efe38a3224f7a07f55eeedcee79
     home: https://github.com/wenisch-tech/s3webui
@@ -15530,7 +15578,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.7.2
-    created: "2026-12-10T16:36:23.969633217Z"
+    created: "2026-12-11T17:30:58.471963851Z"
     description: A graphical web interface for S3 object storage
     digest: fb938036809c769f94022e1ea999de9e77559e0137ef09a70b0627198ef124e8
     home: https://github.com/wenisch-tech/s3webui
@@ -15564,7 +15612,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-12-10T16:36:23.968765382Z"
+    created: "2026-12-11T17:30:58.471106052Z"
     description: A graphical web interface for S3 object storage
     digest: 13da2c668b3839c58cf032a6387eb8b7bf75b074d005d8b10cca9f7e2f9ff412
     home: https://github.com/wenisch-tech/s3webui
@@ -15598,7 +15646,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-10T16:36:23.967601732Z"
+    created: "2026-12-11T17:30:58.47020949Z"
     description: A graphical web interface for S3 object storage
     digest: a8c2eb33413671feac5f7d7c59d64ee3e833982035760d97ff4026677b4854a2
     home: https://github.com/wenisch-tech/s3webui
@@ -15632,7 +15680,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.6.6
-    created: "2026-12-10T16:36:23.965879288Z"
+    created: "2026-12-11T17:30:58.468865646Z"
     description: A graphical web interface for S3 object storage
     digest: 9c5e183a796cc56215e7e743daa9db93c86619ba19217fb10f053461ad1cd2cf
     home: https://github.com/wenisch-tech/s3webui
@@ -15666,7 +15714,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.6.4
-    created: "2026-12-10T16:36:23.965029548Z"
+    created: "2026-12-11T17:30:58.467390279Z"
     description: A graphical web interface for S3 object storage
     digest: e6685d01eb48e6cd6cb04be52256c6d4dfa025fcb43dbaba1ccaae569affa24f
     home: https://github.com/wenisch-tech/s3webui
@@ -15700,7 +15748,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.6.3
-    created: "2026-12-10T16:36:23.964207621Z"
+    created: "2026-12-11T17:30:58.466541687Z"
     description: A graphical web interface for S3 object storage
     digest: 388e6cc5162b28c8bf5ebb52212758dbe0f6ff06df74ffd5c230b491f11225cd
     home: https://github.com/wenisch-tech/s3webui
@@ -15734,7 +15782,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.6.1
-    created: "2026-12-10T16:36:23.963394309Z"
+    created: "2026-12-11T17:30:58.4656958Z"
     description: A graphical web interface for S3 object storage
     digest: 428ebe51cb2fb6c2f1a68d50eb55f142dd874a95e102269ad45ff663ac947d04
     home: https://github.com/wenisch-tech/s3webui
@@ -15768,7 +15816,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-10T16:36:23.962574917Z"
+    created: "2026-12-11T17:30:58.464880531Z"
     description: A graphical web interface for S3 object storage
     digest: df5ffc6f4507c284615a7915dc01a9425cf084beea37494c579161330d31c425
     home: https://github.com/wenisch-tech/s3webui
@@ -15802,7 +15850,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.5.6
-    created: "2026-12-10T16:36:23.961732019Z"
+    created: "2026-12-11T17:30:58.464050253Z"
     description: A graphical web interface for S3 object storage
     digest: 9415a411a6b10b37e028a3113f9b4358f2704e5981dc4001575b896e85542cdb
     home: https://github.com/wenisch-tech/s3webui
@@ -15836,7 +15884,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.5.5
-    created: "2026-12-10T16:36:23.960897538Z"
+    created: "2026-12-11T17:30:58.463200069Z"
     description: A graphical web interface for S3 object storage
     digest: 19ed9ab297cf8993c36f8a69d2bab2aebda32281f7ffe27da25dddbe080568e8
     home: https://github.com/wenisch-tech/s3webui
@@ -15870,7 +15918,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 1.5.4
-    created: "2026-12-10T16:36:23.960050584Z"
+    created: "2026-12-11T17:30:58.46233715Z"
     description: A graphical web interface for S3 object storage
     digest: 5b33a9b7767db0aea45453d01926539402462e60180e3a4ea45ca4a923e2b76c
     home: https://github.com/wenisch-tech/s3webui
@@ -15903,7 +15951,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.5.3
-    created: "2026-12-10T16:36:23.959228015Z"
+    created: "2026-12-11T17:30:58.461494729Z"
     description: A graphical web interface for S3 object storage
     digest: b2db647b12fe9c7fd7f1866dccb53c405c9cbc5442fdb8f5d12a6a06bf23a451
     home: https://github.com/wenisch-tech/s3webui
@@ -15936,7 +15984,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.5.2
-    created: "2026-12-10T16:36:23.958424402Z"
+    created: "2026-12-11T17:30:58.460622974Z"
     description: A graphical web interface for S3 object storage
     digest: 0d6084bdfe61b285900cc157ade4bd3f1f0bad177090d8ffd498b0a200d292ae
     home: https://github.com/wenisch-tech/s3webui
@@ -15969,7 +16017,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-10T16:36:23.957593637Z"
+    created: "2026-12-11T17:30:58.459818755Z"
     description: A graphical web interface for S3 object storage
     digest: 7c50e346534c8c641d5e7e0a3fa3b3e458f121efeb3e0a811be86d5a7b184500
     home: https://github.com/wenisch-tech/s3webui
@@ -16002,7 +16050,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-12-10T16:36:23.956768343Z"
+    created: "2026-12-11T17:30:58.45900039Z"
     description: A graphical web interface for S3 object storage
     digest: 69b18c650ab33869f18bb48277041b0ff82ab51684afe9c622561d632fc86fd7
     home: https://github.com/wenisch-tech/s3webui
@@ -16035,7 +16083,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-10T16:36:23.955904757Z"
+    created: "2026-12-11T17:30:58.458163801Z"
     description: A graphical web interface for S3 object storage
     digest: b17b557ab39437a8f3a58c1f1f97434397d6270221b8155e57bad27d9b8829b8
     home: https://github.com/wenisch-tech/s3webui
@@ -16068,7 +16116,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.3.4
-    created: "2026-12-10T16:36:23.954760072Z"
+    created: "2026-12-11T17:30:58.457283499Z"
     description: A graphical web interface for S3 object storage
     digest: 4f877d23bf40daab55fcd3e039c0b420f98647c4d1face5abe4613ba0d4c2e4b
     home: https://github.com/wenisch-tech/s3webui
@@ -16101,7 +16149,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.3.3
-    created: "2026-12-10T16:36:23.953312606Z"
+    created: "2026-12-11T17:30:58.455693467Z"
     description: A graphical web interface for S3 object storage
     digest: f4c8f0be44c6c99fc79cfc5b0b5bb131ad31ebb0630282149b169be725b59199
     home: https://github.com/wenisch-tech/s3webui
@@ -16134,7 +16182,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.3.2
-    created: "2026-12-10T16:36:23.952530995Z"
+    created: "2026-12-11T17:30:58.454647715Z"
     description: A graphical web interface for S3 object storage
     digest: 5bbe359775b8be5115d54bac3f3d5a12768f9502aaec509679e3b926066468f9
     home: https://github.com/wenisch-tech/s3webui
@@ -16167,7 +16215,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.3.1
-    created: "2026-12-10T16:36:23.951721471Z"
+    created: "2026-12-11T17:30:58.453844619Z"
     description: A graphical web interface for S3 object storage
     digest: 8a829f3b91118c4bcf64f834da8b2472e5bf95a46a941965f94b9b743e0df84b
     home: https://github.com/wenisch-tech/s3webui
@@ -16200,7 +16248,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-10T16:36:23.950910043Z"
+    created: "2026-12-11T17:30:58.453012888Z"
     description: A graphical web interface for S3 object storage
     digest: 9001059e7c5407dfcf8c68b94210aa15583794e0b09a22ce5c5b77dfbe53662e
     home: https://github.com/wenisch-tech/s3webui
@@ -16233,7 +16281,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.2.3
-    created: "2026-12-10T16:36:23.950082044Z"
+    created: "2026-12-11T17:30:58.45216633Z"
     description: A graphical web interface for S3 object storage
     digest: fcdf4afd9099086fb48029e649d00d67c06fc744c7706d03185cae78a55ca554
     home: https://github.com/wenisch-tech/s3webui
@@ -16266,7 +16314,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.2.2
-    created: "2026-12-10T16:36:23.949297046Z"
+    created: "2026-12-11T17:30:58.451343998Z"
     description: A graphical web interface for S3 object storage
     digest: 534144fb72ed2050b96ead247529031f8b66c4e732ee961bd8a0a4b1c88a846d
     home: https://github.com/wenisch-tech/s3webui
@@ -16299,7 +16347,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.2.1
-    created: "2026-12-10T16:36:23.948516496Z"
+    created: "2026-12-11T17:30:58.450555959Z"
     description: A graphical web interface for S3 object storage
     digest: 8a14811141e36dd4b84f0ebd026c809ea0b836f72a6071e37012f250d7a67498
     home: https://github.com/wenisch-tech/s3webui
@@ -16332,7 +16380,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-10T16:36:23.947735435Z"
+    created: "2026-12-11T17:30:58.449765968Z"
     description: A graphical web interface for S3 object storage
     digest: 5f8f1cae40c6ff3213b2d534f4ffaf08c9f83f251de9569d1c7069ab2ee9a3f7
     home: https://github.com/wenisch-tech/s3webui
@@ -16365,7 +16413,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-10T16:36:23.928162504Z"
+    created: "2026-12-11T17:30:58.428422362Z"
     description: A graphical web interface for S3 object storage
     digest: e4686d9ab91ea5817d66e72c3915afd3cbc62c57d326b1ac4ce3e9c25b754708
     home: https://github.com/wenisch-tech/s3webui
@@ -16398,7 +16446,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.0.6
-    created: "2026-12-10T16:36:23.927393767Z"
+    created: "2026-12-11T17:30:58.427595951Z"
     description: A graphical web interface for S3 object storage
     digest: fd4365eba78fc9f4fd697caa65ff6889c50066f48ab5b1ddd5a0a63e21b82dc5
     home: https://github.com/wenisch-tech/s3webui
@@ -16431,7 +16479,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.0.5
-    created: "2026-12-10T16:36:23.92658302Z"
+    created: "2026-12-11T17:30:58.426847427Z"
     description: A graphical web interface for S3 object storage
     digest: 037a0803570ae152813a9d5ffb139c88c195228addc4927b89992c4e55a1d8ad
     home: https://github.com/wenisch-tech/s3webui
@@ -16464,7 +16512,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-10T16:36:23.92584467Z"
+    created: "2026-12-11T17:30:58.426114503Z"
     description: A graphical web interface for S3 object storage
     digest: 411ff626650034587a75af635886b66f24389fe8aede624cce48db75318085b7
     home: https://github.com/wenisch-tech/s3webui
@@ -16497,7 +16545,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-10T16:36:23.925099437Z"
+    created: "2026-12-11T17:30:58.425382279Z"
     description: A graphical web interface for S3 object storage
     digest: 9beff01266d1247a73bc9396325a04ab3b020bc1b440ecd71d8f0d4ed61e9cad
     home: https://github.com/wenisch-tech/s3webui
@@ -16530,7 +16578,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-10T16:36:23.92438938Z"
+    created: "2026-12-11T17:30:58.424658421Z"
     description: A graphical web interface for S3 object storage
     digest: 8a5dab78e57c8954bfdf1c498530cd2c780c9842391bbc8b588eb4e45a14c41b
     home: https://github.com/wenisch-tech/s3webui
@@ -16563,7 +16611,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.26
-    created: "2026-12-10T16:36:23.921854527Z"
+    created: "2026-12-11T17:30:58.422129998Z"
     description: A graphical web interface for S3 object storage
     digest: 25170109ece62ee2395a064457185a19ed915ea3c908f42a6faf3327c4e53617
     home: https://github.com/wenisch-tech/s3webui
@@ -16596,7 +16644,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.25
-    created: "2026-12-10T16:36:23.921229961Z"
+    created: "2026-12-11T17:30:58.421471362Z"
     description: A graphical web interface for S3 object storage
     digest: b517bee691d91645e7a061abeeb1e401d7e94d43345155a2c63e11c264a814da
     home: https://github.com/wenisch-tech/s3webui
@@ -16629,7 +16677,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.24
-    created: "2026-12-10T16:36:23.920590707Z"
+    created: "2026-12-11T17:30:58.42084669Z"
     description: A graphical web interface for S3 object storage
     digest: 5c2b767a283f8e1aacd0a5d21d912707894acdff0e2a3a56368c1ee8bb2ba09b
     home: https://github.com/wenisch-tech/s3webui
@@ -16662,7 +16710,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.22
-    created: "2026-12-10T16:36:23.919681994Z"
+    created: "2026-12-11T17:30:58.419621552Z"
     description: A graphical web interface for S3 object storage
     digest: 83faf1939188240ffb2f9f41863782583062879c0e962e0f543fbe02864590da
     home: https://github.com/wenisch-tech/s3webui
@@ -16695,7 +16743,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.20
-    created: "2026-12-10T16:36:23.918344104Z"
+    created: "2026-12-11T17:30:58.418538831Z"
     description: A graphical web interface for S3 object storage
     digest: dd2d876cb12b57c6a6f1c28298b28b3f4f7d93fd3c4d2dc4314541b7abc7ce9e
     home: https://github.com/wenisch-tech/s3webui
@@ -16728,7 +16776,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.19
-    created: "2026-12-10T16:36:23.917760185Z"
+    created: "2026-12-11T17:30:58.417945338Z"
     description: A graphical web interface for S3 object storage
     digest: 0b60e50e93fb6a0581004956cbf9e63f0ad3e46fc27b49772bc0d443ef3acac5
     home: https://github.com/wenisch-tech/s3webui
@@ -16761,7 +16809,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.14
-    created: "2026-12-10T16:36:23.917158352Z"
+    created: "2026-12-11T17:30:58.417330434Z"
     description: A graphical web interface for S3 object storage
     digest: e1f6588e80aeef6a0accf6804a023deb0cee32eb3afd79652f9106e2dc4661b5
     home: https://github.com/wenisch-tech/s3webui
@@ -16794,7 +16842,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.11
-    created: "2026-12-10T16:36:23.916550587Z"
+    created: "2026-12-11T17:30:58.416719619Z"
     description: A graphical web interface for S3 object storage
     digest: 259793e75f4aec75c3277dab73121789d1e138aaa5880ea5896ed5dbd52d6287
     home: https://github.com/wenisch-tech/s3webui
@@ -16827,7 +16875,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.7
-    created: "2026-12-10T16:36:23.923683982Z"
+    created: "2026-12-11T17:30:58.423950143Z"
     description: A graphical web interface for S3 object storage
     digest: 739a288126ca11fd4c2e0f679c8996437068cf48ca921fb9e6e9f748773e7fb8
     home: https://github.com/wenisch-tech/s3webui
@@ -16860,7 +16908,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-10T16:36:23.92307796Z"
+    created: "2026-12-11T17:30:58.42334112Z"
     description: A graphical web interface for S3 object storage
     digest: b99c976173f8b473d39c03bac9aaa9c04eb48e0fdd2aa9632a5875800181810f
     home: https://github.com/wenisch-tech/s3webui
@@ -16893,7 +16941,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-10T16:36:23.92247214Z"
+    created: "2026-12-11T17:30:58.422724523Z"
     description: A graphical web interface for S3 object storage
     digest: 91c29b660f366ebf6371b45416c2e73fde8c059210831d3bc29fc55235ac24f7
     home: https://github.com/wenisch-tech/s3webui
@@ -16926,7 +16974,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-10T16:36:23.915936531Z"
+    created: "2026-12-11T17:30:58.416124673Z"
     description: A graphical web interface for S3 object storage
     digest: 531cc8efa484d6b442e259f35eaf55b18dccbfa6efc6afcc4190d57c0bf76180
     home: https://github.com/wenisch-tech/s3webui
@@ -16959,7 +17007,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-10T16:36:23.915328657Z"
+    created: "2026-12-11T17:30:58.415513987Z"
     description: A graphical web interface for S3 object storage
     digest: 851f32eb4684f07d07a96f9e7a9dc0f93176be69e29dbc2dfe47a138bde6b87e
     home: https://github.com/wenisch-tech/s3webui
@@ -16992,7 +17040,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.5.3
-    created: "2026-12-10T16:36:23.91474119Z"
+    created: "2026-12-11T17:30:58.414908651Z"
     description: A graphical web interface for S3 object storage
     digest: 879b830580d2987d2a82feb114021e0fbedba8b203378bc8bf1dba0b4aaf90a0
     home: https://github.com/wenisch-tech/s3webui
@@ -17025,7 +17073,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.5.2
-    created: "2026-12-10T16:36:23.914239075Z"
+    created: "2026-12-11T17:30:58.414392173Z"
     description: A graphical web interface for S3 object storage
     digest: 348836d2953db08ee0a6e0395989f89eb3a36a79d4af0fd3fdb1546ba3db3475
     home: https://github.com/wenisch-tech/s3webui
@@ -17058,7 +17106,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.5.1
-    created: "2026-12-10T16:36:23.913751507Z"
+    created: "2026-12-11T17:30:58.413898487Z"
     description: A graphical web interface for S3 object storage
     digest: 0c425051d994300f2930f041caaff977fc433644131d4184bb1ea546dce799b8
     home: https://github.com/wenisch-tech/s3webui
@@ -17091,7 +17139,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-10T16:36:23.913217111Z"
+    created: "2026-12-11T17:30:58.413382679Z"
     description: A graphical web interface for S3 object storage
     digest: 7ca7f85d34bafa02fd6a2ba376c360d4409733ce19fc38e2f1e18057efde738e
     home: https://github.com/wenisch-tech/s3webui
@@ -17124,7 +17172,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-10T16:36:23.912705347Z"
+    created: "2026-12-11T17:30:58.41289269Z"
     description: A graphical web interface for S3 object storage
     digest: 2ccfe5271f8de4cb44e757c73ca370548f6036b2e929e36648f23ec2f2538f4a
     home: https://github.com/wenisch-tech/s3webui
@@ -17157,7 +17205,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 0.3.1
-    created: "2026-12-10T16:36:23.912205135Z"
+    created: "2026-12-11T17:30:58.412384016Z"
     description: A graphical web interface for S3 object storage
     digest: d72c6643d5df4324896f8bbe120d7dc4687386d01aa3fdf31c0d4528e2b75898
     home: https://github.com/wenisch-tech/s3webui
@@ -17191,7 +17239,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/s3webui
     apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-10T16:36:23.911707528Z"
+    created: "2026-12-11T17:30:58.41188527Z"
     description: A graphical web interface for S3 object storage
     digest: a83c72c24819247d3f434aa659babfeda8a4d19ced1883c367440352664f96e5
     home: https://github.com/wenisch-tech/s3webui
@@ -17216,7 +17264,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-10T16:36:23.979119498Z"
+    created: "2026-12-11T17:30:58.48170788Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: ffcde515d19221d7c720f924f81a908d615de3f547210f61e3527a42cd8b0732
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17232,7 +17280,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.6.2
-    created: "2026-12-10T16:36:23.977860498Z"
+    created: "2026-12-11T17:30:58.480378586Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: 57a956a7b9e02d0d8d688357a0857ed7478df92177fc4aee725ab8e057362aec
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17248,7 +17296,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-10T16:36:23.9773042Z"
+    created: "2026-12-11T17:30:58.479840557Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: 1ea5cd7e28e3c0786e3f8c9b1c58653c01247f54070942b00e93e9ca36cbfbe4
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17264,7 +17312,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-10T16:36:23.976778821Z"
+    created: "2026-12-11T17:30:58.479288201Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: b6519df40642769f4a1fc0a15b21438c8f8f1cca1b1810b0056410eed34385c7
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17280,7 +17328,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.5.8
-    created: "2026-12-10T16:36:23.976230689Z"
+    created: "2026-12-11T17:30:58.478710347Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: 13618310de439a04a6028b418e37dd97defce1cc7f95a362202ded120a8dedb1
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17296,7 +17344,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.5.7
-    created: "2026-12-10T16:36:23.97569454Z"
+    created: "2026-12-11T17:30:58.478166366Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: 008250d4c688cfbbee220fba51d4d46f491501bdfcadc0358604de5ecb36610e
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17312,7 +17360,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.5.6
-    created: "2026-12-10T16:36:23.975148622Z"
+    created: "2026-12-11T17:30:58.477608109Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: 311b2d54e18d97449663899db2a6d02131f44ceef06824f77fda6b93ed2a98bb
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17328,7 +17376,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.5.5
-    created: "2026-12-10T16:36:23.974614346Z"
+    created: "2026-12-11T17:30:58.477071503Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: ab5c4d975bdf6cf46261814014c4d0efe00c6ec1dbf9e1d0262875116b563b58
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17344,7 +17392,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.5.4
-    created: "2026-12-10T16:36:23.974039984Z"
+    created: "2026-12-11T17:30:58.476518295Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: 04a8d4e2e22e9344e7a4133dcb783e146aff960e95705b1b39d02fe93e0a0e98
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17360,7 +17408,7 @@ entries:
       org.opencontainers.image.source: https://github.com/wenisch-tech/SMTP2X
     apiVersion: v2
     appVersion: 0.5.3
-    created: "2026-12-10T16:36:23.973504907Z"
+    created: "2026-12-11T17:30:58.47598263Z"
     description: SMTP notifications to GitLab issues and webhooks
     digest: cfef7c964a92bd971917fb05a1b6e3ac0e25bb42658b0acfe11efe0917408c70
     home: https://github.com/wenisch-tech/SMTP2X
@@ -17371,4 +17419,4 @@ entries:
     urls:
     - https://charts.wenisch.tech/smtp2x/smtp2x-0.5.3.tgz
     version: 0.5.3
-generated: "2026-12-10T16:36:23.649681201Z"
+generated: "2026-12-11T17:30:58.157904661Z"
